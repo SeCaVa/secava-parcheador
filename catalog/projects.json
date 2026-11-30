@@ -463,8 +463,8 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack. Empieza partida nueva.",
       "releases": [
         {
-          "id": "soulgold-v0-992",
-          "version": "v0.992",
+          "id": "soulgold-v0-993",
+          "version": "v0.993",
           "publishedAt": "2026-11-25",
           "format": "bps",
           "bases": [
@@ -482,18 +482,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/download/v0.992/Pokemon-SoulGold-Castellano.bps",
-            "sha256": "a6ebcdb71349c6af46e174021b0a9d434e3cd64f08f7b823121c7f50bb42bbe2",
-            "size": 23782833
+            "url": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/download/v0.993/Pokemon-SoulGold-Castellano.bps",
+            "sha256": "51d6492f906290cc3219c6d2981b7d9486c94fa0371fedb40003fb964f02b68e",
+            "size": 23782854
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.992",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.993",
           "output": {
-            "name": "pokemon-soulgold-es-v0.992.gba",
+            "name": "pokemon-soulgold-es-v0.993.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "5214343f",
-              "sha1": "0ad5e81ff5360d72f4a0475ee8e50dfda8a6fbde",
-              "sha256": "e1caa0b095b945dd8ea184aa5bf21afdad41acf1decdbf51e75a01a028f96f0b"
+              "crc32": "7eaaed7a",
+              "sha1": "5d5d3341e3c1c5f28327253f97a9350f050672c4",
+              "sha256": "92d34a384ed7f744d599e6d9deccb79bf5d285648229750601319378afe21876"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack. Empieza partida nueva.",
