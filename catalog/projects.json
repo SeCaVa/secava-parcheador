@@ -519,6 +519,46 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
       "releases": [
         {
+          "id": "odyssey-v0-29",
+          "version": "v0.29",
+          "publishedAt": "2026-12-01",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "odyssey-vanilla",
+              "name": "Pokémon FireRed",
+              "region": "USA · Inglés",
+              "revision": "1.0",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "dd88761c",
+                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/blob/main/README.md ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.29/Odyssey_ES.bps",
+            "sha256": "bb53092db36e505d96f4fb7fa5fd436ec28326f8078539ee9fb4533b3e6d41db",
+            "size": 8053071
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.29",
+          "output": {
+            "name": "odyssey-es-v0.29.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "f5c6f74b",
+              "sha1": "baaed5c7fe5ac6f02c3ed06a20496ec67a27a57c",
+              "sha256": "d0dc943af624cdfb1f7b6dda3a7a721b1cafbb7f64d1dd6bb53fed9b57eac50a"
+            }
+          },
+          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
+          }
+        },
+        {
           "id": "odyssey-v0-28",
           "version": "v0.28",
           "publishedAt": "2026-11-26",
