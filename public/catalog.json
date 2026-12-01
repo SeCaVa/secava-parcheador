@@ -259,9 +259,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). Ya no hace falta el parche oficial de Lazarus v2.",
       "releases": [
         {
-          "id": "lazarus-v1-09",
-          "version": "v1.09",
-          "publishedAt": "2026-11-25",
+          "id": "lazarus-v1-1",
+          "version": "v1.1",
+          "publishedAt": "2026-12-01",
           "format": "bps",
           "bases": [
             {
@@ -278,19 +278,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/download/v1.09/PokemonLazarus_es.bps",
-            "sha256": "ffd3ab2d4a5a28e0e7537d92f26d2c43b6ba4314eb213064ea33420783a1fe74",
-            "size": 15443960,
-            "path": "patches/ffd3ab2d4a5a28e0e7537d92f26d2c43b6ba4314eb213064ea33420783a1fe74.bps"
+            "url": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/download/v1.1/PokemonLazarus_es.bps",
+            "sha256": "89ee13313841a167f6c055db2b2a47113f8ac993a70f52b61b55739643f26df2",
+            "size": 15443997,
+            "path": "patches/89ee13313841a167f6c055db2b2a47113f8ac993a70f52b61b55739643f26df2.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.09",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.1",
           "output": {
-            "name": "lazarus-es-v1.09.gba",
+            "name": "lazarus-es-v1.1.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "c53d5973",
-              "sha1": "7ff08e49bbf7f2624dd3623444d2e2258e0b8902",
-              "sha256": "3bbf38fc90d598cbc08ed54d96a93b1e1027566fdb0c161a7b8fcbd3cc51e65c"
+              "crc32": "391ff341",
+              "sha1": "7e8ac407bd5b3af8f9464964bfa6f06438bf2e54",
+              "sha256": "09ff3dfbd52258b0bda94ffc5886513da0d0a5c9d46745eef7fbf53b7e161cb2"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). Ya no hace falta el parche oficial de Lazarus v2.",
