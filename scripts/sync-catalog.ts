@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir, readdir, unlink, stat } from 'node:fs/promises';
 import { catalogSchema } from '../src/core/catalog';
 import { digest, crcHex } from '../src/core/hash';
-import { inspectPatch } from '../src/core/patch';
+import { inspectPatch, PART_SIZE } from '../src/core/patch';
 const catalog = catalogSchema.parse(JSON.parse(await readFile('catalog/projects.json', 'utf8')));
 // Un SHA de salida repetido con distinto CRC32 delata una entrada copiada sin actualizar.
 const seen = new Map<string, { id: string; crc: string }>();
@@ -51,12 +51,20 @@ for (const project of catalog.projects) for (const release of project.releases) 
   await writeFile(cache, bytes);
   if (!enWeb.has(release.id)) { delete release.patch.path; continue; }
   release.patch.path = `patches/${release.patch.sha256}.${release.format}`;
-  await writeFile(`public/${release.patch.path}`, bytes);
+  if (bytes.length > PART_SIZE * 2) {
+    // Más de 96 MiB: en trozos (GitHub Pages rechaza archivos de más de 100 MiB).
+    const parts = Math.ceil(bytes.length / PART_SIZE);
+    release.patch.parts = parts;
+    for (let i = 1; i <= parts; i++) await writeFile(`public/${release.patch.path}.${i}`, bytes.subarray((i - 1) * PART_SIZE, i * PART_SIZE));
+  } else {
+    delete release.patch.parts;
+    await writeFile(`public/${release.patch.path}`, bytes);
+  }
 }
 await writeFile('public/catalog.json', JSON.stringify(catalog, null, 2));
-const retained = new Set(catalog.projects.flatMap(p=>p.releases.map(r=>r.patch.path?.split('/').at(-1))));
+const retained = new Set(catalog.projects.flatMap(p=>p.releases.flatMap(r=>{ const f = r.patch.path?.split('/').at(-1); if (!f) return []; return r.patch.parts ? Array.from({ length: r.patch.parts }, (_, i) => `${f}.${i + 1}`) : [f]; })));
 for (const entry of await readdir('public/patches',{withFileTypes:true})) {
-  if (entry.isFile() && /^[a-f0-9]{64}\.(bps|ups)$/.test(entry.name) && !retained.has(entry.name)) await unlink(`public/patches/${entry.name}`);
+  if (entry.isFile() && /^[a-f0-9]{64}\.(bps|ups)(\.[1-9])?$/.test(entry.name) && !retained.has(entry.name)) await unlink(`public/patches/${entry.name}`);
 }
 let ocupado = 0;
 for (const entry of await readdir('public/patches',{withFileTypes:true})) if (entry.isFile()) ocupado += (await stat(`public/patches/${entry.name}`)).size;

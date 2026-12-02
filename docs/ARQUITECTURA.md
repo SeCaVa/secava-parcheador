@@ -22,7 +22,7 @@ Se rechazan truncamientos, metadatos fuera de rango, offsets negativos inválido
 
 ## Recursos y límites
 
-- Original: 1 byte–64 MiB; resultado: hasta 64 MiB; parche: hasta 40 MiB. Son límites de esta aplicación, no de los formatos.
+- Original: 1 byte–512 MiB; resultado: hasta 512 MiB; parche: hasta 192 MiB (los de más de 96 MiB se sirven en trozos de 48 MiB, `patch.parts`, porque GitHub Pages no admite archivos de más de 100 MiB). Son límites de esta aplicación, no de los formatos.
 - `SubtleCrypto.digest` no es streaming: requiere todo el archivo en memoria ([MDN](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/digest)). BPS necesita acceso aleatorio a origen y salida. No se afirma que pueda procesar imágenes de disco grandes con memoria constante.
 - La memoria real supera el tamaño de la ROM: original, resultado, parche, copias temporales de WebCrypto, Blob y buffers de descarga. Para el máximo pueden requerirse varios cientos de MiB libres. La recolección de basura y la memoria disponible dependen del navegador y del dispositivo.
 - El Worker protege la capacidad de respuesta, no elimina los límites de memoria. La interfaz maneja errores recuperables y permite cancelar. No puede interceptar con garantías que el sistema operativo termine una pestaña entera por falta de memoria.

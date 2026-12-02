@@ -1,6 +1,10 @@
 import { crc32 } from './hash';
-export const MAX_ROM = 64 * 1024 * 1024;
-export const MAX_PATCH = 40 * 1024 * 1024;
+// NDS: Negro 2 y sus hacks ocupan 512 MiB y sus parches superan los 100 MiB.
+export const MAX_ROM = 512 * 1024 * 1024;
+export const MAX_PATCH = 192 * 1024 * 1024;
+// GitHub Pages no sirve archivos de más de 100 MiB: los parches grandes se alojan en trozos.
+export const PART_SIZE = 48 * 1024 * 1024;
+export const MAX_PARTS = Math.ceil(MAX_PATCH / PART_SIZE);
 export type Format = 'bps' | 'ups';
 class Reader {
   pos = 4;
@@ -30,7 +34,7 @@ export function inspectPatch(patch: Uint8Array) {
   if (magic !== 'BPS1' && magic !== 'UPS1') throw new Error('El archivo no es un parche BPS o UPS.');
   if (crc32(patch.subarray(0, -4)) !== u32(patch, patch.length - 4)) throw new Error('CRC32 del parche incorrecto: archivo dañado.');
   const reader = new Reader(patch), sourceSize = reader.number(), targetSize = reader.number();
-  if (sourceSize > MAX_ROM || targetSize > MAX_ROM) throw new Error('Esta versión admite ROMs de hasta 64 MiB.');
+  if (sourceSize > MAX_ROM || targetSize > MAX_ROM) throw new Error('Esta versión admite ROMs de hasta 512 MiB.');
   return { format: magic === 'BPS1' ? 'bps' as const : 'ups' as const, sourceSize, targetSize,
     sourceCrc: u32(patch, patch.length - 12), targetCrc: u32(patch, patch.length - 8), reader };
 }

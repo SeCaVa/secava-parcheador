@@ -62,7 +62,7 @@ describe('errores estructurales sin desactivar checksums', () => {
   it('BPS metadatos truncados', () => { const p = bps(s, s); p[6] = 0xff; expect(() => applyPatch(s, recheck(p))).toThrow(/Metadatos/); });
   it('varint truncado', () => { const p = finish([66,80,83,49,0,0], s, s); expect(() => inspectPatch(p)).toThrow(/truncado/); });
   it('varint fuera del entero seguro', () => { const p = finish([66,80,83,49,...Array(8).fill(127),128], s, s); expect(() => inspectPatch(p)).toThrow(/rango|largo/); });
-  it('no asigna un resultado mayor de 64 MiB', () => { const p = finish([66,80,83,49,...number(3),...number(MAX_ROM + 1),128], s, s); expect(() => applyPatch(s, p)).toThrow(/64 MiB/); });
+  it('no asigna un resultado mayor de 512 MiB', () => { const p = finish([66,80,83,49,...number(3),...number(MAX_ROM + 1),128], s, s); expect(() => applyPatch(s, p)).toThrow(/512 MiB/); });
   it('UPS respeta salto de un byte tras cero', () => { const a = bytes('ABCDE'), b = bytes('XBXDY'); expect(applyPatch(a, ups(a, b))).toEqual(b); });
   it('UPS crece con ceros virtuales y reduce el original', () => { const a = Uint8Array.of(1,2), b = Uint8Array.of(1,2,0,8,9); expect(applyPatch(a, ups(a,b))).toEqual(b); expect(applyPatch(b, ups(b,a))).toEqual(a); });
   it('UPS sin cambios ni registros', () => expect(applyPatch(s, ups(s,s))).toEqual(s));

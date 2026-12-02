@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { MAX_ROM, MAX_PATCH } from './patch';
+import { MAX_ROM, MAX_PATCH, MAX_PARTS } from './patch';
 const hex = (length: number) => z.string().regex(new RegExp(`^[a-fA-F0-9]{${length}}$`)).transform(s => s.toLowerCase());
 export const hashesSchema = z.object({ crc32: hex(8), sha1: hex(40).optional(), sha256: hex(64).optional() });
 export const identitySchema = z.object({
@@ -12,7 +12,9 @@ export const releaseSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), version: z.string().min(1), publishedAt: z.string().date(),
   format: z.enum(['bps', 'ups']), bases: z.array(identitySchema).min(1),
   patch: z.object({ url: githubUrl, sha256: hex(64), size: z.number().int().min(18).max(MAX_PATCH),
-    path: z.string().regex(/^(?:patches\/[a-f0-9]{64}\.(?:bps|ups)|demo\/sample\.(?:bps|ups))$/).optional() }),
+    path: z.string().regex(/^(?:patches\/[a-f0-9]{64}\.(?:bps|ups)|demo\/sample\.(?:bps|ups))$/).optional(),
+    // Lo genera el build: el parche se sirve como path.1 … path.N y el navegador los une.
+    parts: z.number().int().min(2).max(MAX_PARTS).optional() }),
   releaseUrl: githubUrl, output: z.object({ name: z.string().regex(/^[a-zA-Z0-9_.-]+$/), size: z.number().int().min(1).max(MAX_ROM), hashes: hashesSchema }),
   instructions: z.string(),
   // Explicit maintainer declaration; never infer a license from a public repo.
