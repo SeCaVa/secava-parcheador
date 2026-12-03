@@ -460,12 +460,12 @@
       "platform": "GBA",
       "status": "experimental",
       "repository": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano",
-      "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack. Empieza partida nueva.",
+      "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack, con aleatorizador opcional (habla con Slowking en Pueblo Primavera). Empieza partida nueva.",
       "releases": [
         {
-          "id": "soulgold-v0-993",
-          "version": "v0.993",
-          "publishedAt": "2026-11-25",
+          "id": "soulgold-v0-994",
+          "version": "v0.994",
+          "publishedAt": "2026-12-03",
           "format": "bps",
           "bases": [
             {
@@ -482,21 +482,21 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/download/v0.993/Pokemon-SoulGold-Castellano.bps",
-            "sha256": "51d6492f906290cc3219c6d2981b7d9486c94fa0371fedb40003fb964f02b68e",
-            "size": 23782854
+            "url": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/download/v0.994/Pokemon-SoulGold-Castellano.bps",
+            "sha256": "c9c9330cc5b26458a6b34b7bcadc0a1157f07d70afeff6fdd9ea5aa37cf62cc6",
+            "size": 23770034
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.993",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.994",
           "output": {
-            "name": "pokemon-soulgold-es-v0.993.gba",
+            "name": "pokemon-soulgold-es-v0.994.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "7eaaed7a",
-              "sha1": "5d5d3341e3c1c5f28327253f97a9350f050672c4",
-              "sha256": "92d34a384ed7f744d599e6d9deccb79bf5d285648229750601319378afe21876"
+              "crc32": "9c3974c1",
+              "sha1": "227e7f4a597da58cea7b0ff4913441b74c46948c",
+              "sha256": "294404fb1d79b5aa39e115f1f7390a19db6e12b920d9c5ad08b2f0de4aed3a2d"
             }
           },
-          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack. Empieza partida nueva.",
+          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack, con aleatorizador opcional (habla con Slowking en Pueblo Primavera). Empieza partida nueva.",
           "redistribution": {
             "allowed": true,
             "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
