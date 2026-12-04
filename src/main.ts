@@ -33,7 +33,7 @@ root.innerHTML = `
       <div id="drop-zone" class="drop-zone"><div class="cartridge" aria-hidden="true"><div class="cart-label"><span>SCV</span><b>↧</b><small>ROM FILE</small></div><div class="cart-pins"></div></div>
         <h3>Tu próxima aventura<br>empieza aquí.</h3><p>Arrastra tu ROM a esta pantalla</p><span class="or">o</span><button id="choose" class="primary">Seleccionar ROM <span aria-hidden="true">↗</span></button>
         <small>ARCHIVO SIN COMPRIMIR · HASTA 512 MiB</small></div>
-      <input class="visually-hidden" id="rom-file" type="file" accept=".gba,.gbc,.gb,.nes,.sfc,.smc,.bin,.rom" aria-label="Seleccionar archivo ROM">
+      <input class="visually-hidden" id="rom-file" type="file" accept=".gba,.gbc,.gb,.nes,.sfc,.smc,.nds,.bin,.rom" aria-label="Seleccionar archivo ROM">
       <div class="file-info" id="file-info" hidden></div>
       <div class="screen-bottom"><span aria-hidden="true">◆</span><span>Tu archivo se queda en tu dispositivo.</span><span aria-hidden="true">◆</span></div></div>
     <div class="operation"><div class="operation-title"><span id="phase-label">ESPERANDO ROM</span><span id="percent">—</span></div><progress id="progress" max="100" value="0" aria-label="Progreso de la operación"></progress><p id="live" role="status" aria-live="polite">El sistema reconocerá tu ROM por sus hashes.</p><button id="cancel" class="text-button" hidden>Cancelar operación</button></div>
