@@ -784,7 +784,7 @@
       "image": "images/boundless-black-2.png",
       "releases": [
         {
-          "id": "boundless-black-2-v0-63",
+          "id": "boundless-black-2-v0-64",
           "version": "v0.63",
           "publishedAt": "2026-12-02",
           "format": "bps",
@@ -803,18 +803,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.63/Boundless_ES_BCF2CBC7.bps",
-            "sha256": "450a274f1f0fa144f51ca2b8e28b96354bfa8a498efae68f32f8f52161b9fcdb",
-            "size": 126436745
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.64/Boundless_ES_46630E7C.bps",
+            "sha256": "25de406002b46f2fe422cc13665355a9efbeb64d6471fa1eefba69c197004e0a",
+            "size": 126449821
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.63",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.64",
           "output": {
-            "name": "boundless-black-2-es-v0.63.nds",
+            "name": "boundless-black-2-es-v0.64.nds",
             "size": 536870912,
             "hashes": {
-              "crc32": "bcf2cbc7",
-              "sha1": "f90bf1df2bb9bfd142df671ec79e65ad79db05f3",
-              "sha256": "e589aec03decf7754c57f873904252c147c4be3ebfb6234ba345bfae0c276ea2"
+              "crc32": "46630e7c",
+              "sha1": "b2e640cd17571b06cf4a731fbceb63662f72a8f0",
+              "sha256": "b3755b410127275124dd82bcee9f926ffd8f0fd34d92a9bce85efc85bb6daeba"
             }
           },
           "instructions": "Se aplica directamente a Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, de 512 MiB (CRC32 D4427FD1). No uses Negro 2 en castellano ni el hack ya parcheado. Es un juego de NDS de 512 MiB: si el navegador del móvil se queda sin memoria, cierra otras pestañas o usa un ordenador.",
