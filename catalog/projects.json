@@ -784,9 +784,9 @@
       "image": "images/boundless-black-2.png",
       "releases": [
         {
-          "id": "boundless-black-2-v0-67",
-          "version": "v0.67",
-          "publishedAt": "2026-12-05",
+          "id": "boundless-black-2-v0-68",
+          "version": "v0.68",
+          "publishedAt": "2026-12-06",
           "format": "bps",
           "bases": [
             {
@@ -803,18 +803,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.67/Boundless_ES_83EF3A5A.bps",
-            "sha256": "3ba34c918f19d6c97da3e150110c2b3a1c08bcb7126022c2a15eff9b61653d1e",
-            "size": 126479407
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.68/Boundless_ES_76A1BD67.bps",
+            "sha256": "cb0d23b0f1f52c24ebd335f73acb428e0051e9a439a0b86381add5e16a0c8147",
+            "size": 126541970
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.67",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.68",
           "output": {
-            "name": "boundless-black-2-es-v0.67.nds",
+            "name": "boundless-black-2-es-v0.68.nds",
             "size": 536870912,
             "hashes": {
-              "crc32": "83ef3a5a",
-              "sha1": "4129cfce5b6c6a9dda1ef6c9d93a525a6b54818e",
-              "sha256": "da9ed2902ea2439cc0c023b38827001a62163c116e495c1d283133e136903414"
+              "crc32": "76a1bd67",
+              "sha1": "9916675dc86fbebe755136a0587e625ea5445127",
+              "sha256": "600e0ec42619e956c5c4002f0b673ed1cd8ffa16d2fc32c4eda98817d9abdd39"
             }
           },
           "instructions": "Se aplica directamente a Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, de 512 MiB (CRC32 D4427FD1). No uses Negro 2 en castellano ni el hack ya parcheado. Es un juego de NDS de 512 MiB: si el navegador del móvil se queda sin memoria, cierra otras pestañas o usa un ordenador.",
