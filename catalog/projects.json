@@ -824,6 +824,62 @@
           }
         }
       ]
+    },
+    {
+      "id": "boundless-black-2-en",
+      "number": 13,
+      "name": "Pokémon Boundless Black 2 SCV Edition (English)",
+      "description": "magickappy's Black 2 hack in English, with an optional in-game randomizer, Nuzlocke mode, quick menu (START + R), DexNav on L and original Black style.",
+      "author": "magickappy",
+      "credits": "SCV Edition: SeCaVa. Full credits in the official repository.",
+      "platform": "NDS",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano",
+      "instructions": "Apply it directly to Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, 512 MiB (CRC32 D4427FD1). Do not use a Spanish Black 2 or the already patched hack. It is a 512 MiB NDS game: if your phone browser runs out of memory, close other tabs or use a computer.",
+      "image": "images/boundless-black-2.png",
+      "releases": [
+        {
+          "id": "boundless-black-2-en-v0-71",
+          "version": "en-v0.71",
+          "publishedAt": "2026-12-07",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "boundless-black-2-base",
+              "name": "Pokémon Black Version 2",
+              "region": "USA / Europe · English",
+              "revision": "NDSi Enhanced",
+              "size": 536870912,
+              "hashes": {
+                "crc32": "d4427fd1",
+                "sha1": "e51e6dfb8678a3d19dcd2a10691b96a569ca0abb"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/blob/main/README.md ; SHA-1 de la copia de referencia (No-Intro: Pokemon - Black Version 2 (USA, Europe) (NDSi Enhanced))"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/en-v0.71/Boundless_EN_17E1C055.bps",
+            "sha256": "f27f51b8e848871db9de72010a424db2a1c8556b8bedb3e0e3a6da19a9aad3ba",
+            "size": 117329303
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/en-v0.71",
+          "output": {
+            "name": "boundless-black-2-scv-edition-en-v0.71.nds",
+            "size": 536870912,
+            "hashes": {
+              "crc32": "17e1c055",
+              "sha1": "e8c8cf7332a2feb4f170d82e6b454d4deef8b264",
+              "sha256": "636c8942579dab6def4c92ce3221a3900a484de4bbedeebbb419e23c911bab6d"
+            }
+          },
+          "instructions": "Apply it directly to Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, 512 MiB (CRC32 D4427FD1). Do not use a Spanish Black 2 or the already patched hack. It is a 512 MiB NDS game: if your phone browser runs out of memory, close other tabs or use a computer.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 7-dic-2026: «La inglesa tiene que aparecer en el parcheador con su guía en inglés»."
+          }
+        }
+      ],
+      "language": "en"
     }
   ]
 }

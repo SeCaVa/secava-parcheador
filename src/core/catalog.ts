@@ -28,7 +28,8 @@ export const projectSchema = z.object({
   repository: githubUrl, instructions: z.string(), pendingReason: z.string().optional(),
   releases: z.array(releaseSchema),
   pendingReleases: z.array(releaseSchema.omit({ redistribution: true }).extend({ blockedReason: z.string() })).optional(),
-  demo: z.boolean().optional()
+  demo: z.boolean().optional(),
+  language: z.enum(['es', 'en']).optional()   // idioma del juego parcheado (sin él, castellano)
 });
 export const catalogSchema = z.object({ schemaVersion: z.literal(1), projects: z.array(projectSchema) }).superRefine((c, ctx) => {
   if (new Set(c.projects.map(p => p.id)).size !== c.projects.length) ctx.addIssue({ code: 'custom', message: 'Proyectos duplicados' });
