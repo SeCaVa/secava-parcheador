@@ -125,3 +125,11 @@ test('32 MiB sintéticos en un Worker sin bloquear controles', async ({ page }) 
   await expect(page.getByRole('status')).toContainText('reconocerá');
   expect(errors).toEqual([]);
 });
+test('interfaz en inglés con ?lang=en y vuelta al castellano', async ({ page }) => {
+  await page.goto('/?lang=en');
+  await expect(page.getByText(/projects enabled/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Your adventures/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /Sound: off/ })).toBeVisible();
+  await page.goto('/?lang=es');
+  await expect(page.getByText(/proyectos habilitados/)).toBeVisible();
+});

@@ -14,10 +14,10 @@ export default defineConfig({
     { command: 'npm run dev -- --port 4175 --strictPort', url: 'http://127.0.0.1:4175', reuseExistingServer: !process.env.CI }
   ],
   projects: [
-    { name: 'chrome-desktop', use: { ...devices['Desktop Chrome'], channel: process.env.CI ? undefined : 'chrome' } },
-    { name: 'firefox-desktop', use: { ...devices['Desktop Firefox'], launchOptions: firefoxLaunchOptions } },
-    { name: 'webkit-desktop', use: { ...devices['Desktop Safari'] } },
-    { name: 'chrome-mobile', use: { ...devices['Pixel 7'], channel: process.env.CI ? undefined : 'chrome' } },
-    { name: 'webkit-mobile', use: { ...devices['iPhone 13'] } }
+    { name: 'chrome-desktop', use: { ...devices['Desktop Chrome'], locale: 'es-ES', channel: process.env.CI ? undefined : 'chrome' } },
+    { name: 'firefox-desktop', use: { ...devices['Desktop Firefox'], locale: 'es-ES', launchOptions: firefoxLaunchOptions } },
+    { name: 'webkit-desktop', use: { ...devices['Desktop Safari'], locale: 'es-ES' } },
+    { name: 'chrome-mobile', use: { ...devices['Pixel 7'], locale: 'es-ES', channel: process.env.CI ? undefined : 'chrome' } },
+    { name: 'webkit-mobile', use: { ...devices['iPhone 13'], locale: 'es-ES' } }
   ]
 });
