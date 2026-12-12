@@ -259,8 +259,8 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). Ya no hace falta el parche oficial de Lazarus v2.",
       "releases": [
         {
-          "id": "lazarus-v1-11",
-          "version": "v1.11",
+          "id": "lazarus-v1-12",
+          "version": "v1.12",
           "publishedAt": "2026-12-12",
           "format": "bps",
           "bases": [
@@ -278,19 +278,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/download/v1.11/PokemonLazarus_es.bps",
-            "sha256": "3f6ae14bd40764e7997cede27e6b871915c8bd3d1fc6e8599574c6074b66a5e8",
-            "size": 15443664,
-            "path": "patches/3f6ae14bd40764e7997cede27e6b871915c8bd3d1fc6e8599574c6074b66a5e8.bps"
+            "url": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/download/v1.12/PokemonLazarus_es.bps",
+            "sha256": "2214018c2218eca421865cb22eff21f19304fe0d9467e20e29c084c7e5e35c21",
+            "size": 15443804,
+            "path": "patches/2214018c2218eca421865cb22eff21f19304fe0d9467e20e29c084c7e5e35c21.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.11",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.12",
           "output": {
-            "name": "lazarus-es-v1.11.gba",
+            "name": "lazarus-es-v1.12.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "ed794fd7",
-              "sha1": "537c0fa2c81f0e625b73e5bb03fe206f9fb7ddbc",
-              "sha256": "d01fcc201d2f29e9f8711be11441caf672a81c093a1d7500fe22f589f220ace4"
+              "crc32": "7499855e",
+              "sha1": "78d11551e3d962737703abb00a1bdbedd74a8d1e",
+              "sha256": "6ee6752bdb44713f564a9e5f74fbb87805103323bb9294ba63ecefe8e0e7d253"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). Ya no hace falta el parche oficial de Lazarus v2.",
