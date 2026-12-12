@@ -727,8 +727,8 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
       "releases": [
         {
-          "id": "hyper-emerald-v0-57",
-          "version": "v0.57",
+          "id": "hyper-emerald-v0-58",
+          "version": "v0.58",
           "publishedAt": "2026-12-12",
           "format": "bps",
           "bases": [
@@ -746,18 +746,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.57/HyperEmerald_ES.bps",
-            "sha256": "1c6425776f5c4e8437b821b4d8cad8822c28714701e5bf02fb16187b60b69706",
-            "size": 15484709
+            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.58/HyperEmerald_ES.bps",
+            "sha256": "57300fc53eed0046ec28f03bd9873329c8642fe03873c837faf7b5c789a6f9f1",
+            "size": 15484848
           },
-          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.57",
+          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.58",
           "output": {
-            "name": "pokemon-hyper-emerald-es-v0.57.gba",
+            "name": "pokemon-hyper-emerald-es-v0.58.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "5c3d0c96",
-              "sha1": "2a4539f84c829261aa21a15943954a66213c6a51",
-              "sha256": "c212f038cce0bde4f94dea4ca70560947ff40ff22b26467bf4d9938857984917"
+              "crc32": "8435b1e7",
+              "sha1": "98f31fcbc0fdde7d9418ef083f6c22278401f45e",
+              "sha256": "4f91185ced167f24d7e7d96d326016ef19e23ede9f642afb4f60f5d12853ce33"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
