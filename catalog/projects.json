@@ -293,46 +293,6 @@
             "allowed": true,
             "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
           }
-        },
-        {
-          "id": "lazarus-v1-1",
-          "version": "v1.1",
-          "publishedAt": "2026-12-01",
-          "format": "bps",
-          "bases": [
-            {
-              "id": "lazarus-vanilla",
-              "name": "Pokémon Emerald",
-              "region": "USA / Europe · Inglés",
-              "revision": "Base original documentada",
-              "size": 16777216,
-              "hashes": {
-                "crc32": "1f1c08fb",
-                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
-              },
-              "evidence": "https://github.com/SeCaVa/EmeraldRogue-Castellano/blob/main/README.md ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
-            }
-          ],
-          "patch": {
-            "url": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/download/v1.1/PokemonLazarus_es.bps",
-            "sha256": "89ee13313841a167f6c055db2b2a47113f8ac993a70f52b61b55739643f26df2",
-            "size": 15443997
-          },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.1",
-          "output": {
-            "name": "lazarus-es-v1.1.gba",
-            "size": 33554432,
-            "hashes": {
-              "crc32": "391ff341",
-              "sha1": "7e8ac407bd5b3af8f9464964bfa6f06438bf2e54",
-              "sha256": "09ff3dfbd52258b0bda94ffc5886513da0d0a5c9d46745eef7fbf53b7e161cb2"
-            }
-          },
-          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). Ya no hace falta el parche oficial de Lazarus v2.",
-          "redistribution": {
-            "allowed": true,
-            "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
-          }
         }
       ],
       "pendingReleases": [],
