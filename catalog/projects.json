@@ -463,6 +463,46 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack, con aleatorizador opcional (habla con Slowking en Pueblo Primavera). Empieza partida nueva.",
       "releases": [
         {
+          "id": "soulgold-v0-997",
+          "version": "v0.997",
+          "publishedAt": "2026-12-12",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "soulgold-vanilla",
+              "name": "Pokémon Emerald",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "1f1c08fb",
+                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/blob/main/README.md ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/download/v0.997/Pokemon-SoulGold-Castellano.bps",
+            "sha256": "a2fd48cadcd4bc98cf3c8f2c7af2a6eb4c65ffb6a8680c6bd030e58efb9b6f68",
+            "size": 23780076
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.997",
+          "output": {
+            "name": "pokemon-soulgold-es-v0.997.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "c3fc003b",
+              "sha1": "b789511ec697dfeb6ae9fa145c93343f361e2de6",
+              "sha256": "d4b5549291649edae2771dd6e165ce00b22004c9b812ebe44ca585569eb8f793"
+            }
+          },
+          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el parche de SoulGold en inglés. Versión de prueba, sobre la 1.2.1 del hack, con aleatorizador opcional y modo Nuzlocke (habla con Slowking en Pueblo Primavera) y menú rápido (START + R). Empieza partida nueva.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
+          }
+        },
+        {
           "id": "soulgold-v0-996",
           "version": "v0.996",
           "publishedAt": "2026-12-08",
