@@ -767,9 +767,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
       "releases": [
         {
-          "id": "hyper-emerald-v0-58",
-          "version": "v0.58",
-          "publishedAt": "2026-12-12",
+          "id": "hyper-emerald-v0-59",
+          "version": "v0.59",
+          "publishedAt": "2026-12-14",
           "format": "bps",
           "bases": [
             {
@@ -786,18 +786,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.58/HyperEmerald_ES.bps",
-            "sha256": "57300fc53eed0046ec28f03bd9873329c8642fe03873c837faf7b5c789a6f9f1",
-            "size": 15484848
+            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.59/HyperEmerald_ES.bps",
+            "sha256": "a232fa4623f664c6b9a335aa6b2db796113485df3aa97ce9832cf390e069a62d",
+            "size": 15487184
           },
-          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.58",
+          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.59",
           "output": {
-            "name": "pokemon-hyper-emerald-es-v0.58.gba",
+            "name": "pokemon-hyper-emerald-es-v0.59.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "8435b1e7",
-              "sha1": "98f31fcbc0fdde7d9418ef083f6c22278401f45e",
-              "sha256": "4f91185ced167f24d7e7d96d326016ef19e23ede9f642afb4f60f5d12853ce33"
+              "crc32": "0f8b5f70",
+              "sha1": "c3ecc2ad72fe5ff448ba1ae19de49d3a0eda1a72",
+              "sha256": "9d0ac9e286a9f4bf07b167d15d0f75eeb0d21f4b6c719dc5051cf8479522ab2a"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
