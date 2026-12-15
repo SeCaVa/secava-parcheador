@@ -311,9 +311,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Ya no hace falta el parche de Radical Red 4.1.",
       "releases": [
         {
-          "id": "radical-red-v1-1",
-          "version": "v1.1",
-          "publishedAt": "2026-12-12",
+          "id": "radical-red-v1-11",
+          "version": "v1.11",
+          "publishedAt": "2026-12-15",
           "format": "bps",
           "bases": [
             {
@@ -330,18 +330,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/download/v1.1/RadicalRed_ES_v1.1.bps",
-            "sha256": "9c23d4743d0cfea4ae78521f696f1ab2f774a4373b84bda350c8e3f475f8fc44",
-            "size": 17236412
+            "url": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/download/v1.11/RadicalRed_ES_v1.11.bps",
+            "sha256": "d5ae83b91e910672e62a80181ab080cc754868d4868ca8d0f37c98be54921513",
+            "size": 17236714
           },
-          "releaseUrl": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.1",
+          "releaseUrl": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.11",
           "output": {
-            "name": "radical-red-es-v1.1.gba",
+            "name": "radical-red-es-v1.11.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "6078726f",
-              "sha1": "9c3bc5940ce5370cf741a2051149f80eab8e5517",
-              "sha256": "9da8498699acfe0de58ce23de3e91e812623784719a70370563faa60942f71f5"
+              "crc32": "0013ceb0",
+              "sha1": "29ca65bf1f22a23f7793224c5ed715a625148cac",
+              "sha256": "4a18ed555913070d25caf7737285d1129ee653d24a36560b08c9486f2844af4f"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Ya no hace falta el parche de Radical Red 4.1.",
