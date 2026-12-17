@@ -1040,6 +1040,60 @@
         }
       ],
       "language": "en"
+    },
+    {
+      "id": "super-mario-mon",
+      "number": 14,
+      "name": "Pokémon SuperMarioMon",
+      "description": "El hack de Mario y su pandilla sobre Emerald, con diálogos y menús en castellano.",
+      "author": "Autores de SuperMarioMon 1.5.2 (Anniversary)",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "platform": "GBA",
+      "status": "active",
+      "repository": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
+      "releases": [
+        {
+          "id": "super-mario-mon-v0-51",
+          "version": "v0.51",
+          "publishedAt": "2026-12-15",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "super-mario-mon-vanilla",
+              "name": "Pokémon Emerald",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "1f1c08fb",
+                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.51 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.51/SuperMarioMon_ES.bps",
+            "sha256": "bebb73d89e163df039822d43bd851d63661b8ae13f5016e70e61f1daeede23e9",
+            "size": 14205323
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.51",
+          "output": {
+            "name": "super-mario-mon-es-v0.51.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "9c4682f0"
+            }
+          },
+          "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 17-dic-2026: repositorio hecho público y petición de añadirlo al parcheador."
+          }
+        }
+      ],
+      "pendingReleases": [],
+      "image": "images/super-mario-mon.png"
     }
   ]
 }
