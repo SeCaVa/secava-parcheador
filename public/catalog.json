@@ -756,9 +756,9 @@
       "instructions": "Se aplica directamente a Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, de 512 MiB (CRC32 D4427FD1). No uses Negro 2 en castellano ni el hack ya parcheado. Es un juego de NDS de 512 MiB: si el navegador del móvil se queda sin memoria, cierra otras pestañas o usa un ordenador.",
       "releases": [
         {
-          "id": "boundless-black-2-v0-80",
-          "version": "v0.80",
-          "publishedAt": "2026-12-15",
+          "id": "boundless-black-2-v0-81",
+          "version": "v0.81",
+          "publishedAt": "2026-12-23",
           "format": "bps",
           "bases": [
             {
@@ -775,20 +775,20 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.80/Boundless_ES_5D2DDF43.bps",
-            "sha256": "bdaa6e6cc95bbfbaac9667a50fe35fe4fc427227a58837d87706f3949c680920",
-            "size": 160215563,
-            "path": "patches/bdaa6e6cc95bbfbaac9667a50fe35fe4fc427227a58837d87706f3949c680920.bps",
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.81/Boundless_ES_FBB947A9.bps",
+            "sha256": "a72f14453f666619c011368e7ceeb448c09129726ae398cb95d27756d70dc1ec",
+            "size": 160232399,
+            "path": "patches/a72f14453f666619c011368e7ceeb448c09129726ae398cb95d27756d70dc1ec.bps",
             "parts": 4
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.80",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.81",
           "output": {
-            "name": "boundless-black-2-es-v0.80.nds",
+            "name": "boundless-black-2-es-v0.81.nds",
             "size": 536870912,
             "hashes": {
-              "crc32": "5d2ddf43",
-              "sha1": "6a14ce87022d4808f3a197a2b67c8c8d33308e4e",
-              "sha256": "f60d561d1f1e5e75705250e3eb5a73ac807bbf5075f4e4ddb9ba65e691dfdbc6"
+              "crc32": "fbb947a9",
+              "sha1": "d769ce93691a1e4c6686890ba110c1affe83916e",
+              "sha256": "c88b4fff319490a2bcbb709f7b8b1f51c0045c03e86b37d36b50b3c357d90878"
             }
           },
           "instructions": "Se aplica directamente a Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, de 512 MiB (CRC32 D4427FD1). No uses Negro 2 en castellano ni el hack ya parcheado. Es un juego de NDS de 512 MiB: si el navegador del móvil se queda sin memoria, cierra otras pestañas o usa un ordenador.",
