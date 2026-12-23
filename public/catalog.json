@@ -316,9 +316,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Ya no hace falta el parche de Radical Red 4.1.",
       "releases": [
         {
-          "id": "radical-red-v1-12",
-          "version": "v1.12",
-          "publishedAt": "2026-12-22",
+          "id": "radical-red-v1-13",
+          "version": "v1.13",
+          "publishedAt": "2026-12-23",
           "format": "bps",
           "bases": [
             {
@@ -335,19 +335,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/download/v1.12/RadicalRed_ES_v1.12.bps",
-            "sha256": "9110d9b4e2ebf18517e571d5cc2f6e72dd9ba961b48bca4c8607e63f6daa378b",
-            "size": 17234990,
-            "path": "patches/9110d9b4e2ebf18517e571d5cc2f6e72dd9ba961b48bca4c8607e63f6daa378b.bps"
+            "url": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/download/v1.13/RadicalRed_ES_v1.13.bps",
+            "sha256": "586de3c70353fc203b1684b963242d99225588f87c01708b2c22c0fc38a21501",
+            "size": 17235260,
+            "path": "patches/586de3c70353fc203b1684b963242d99225588f87c01708b2c22c0fc38a21501.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.12",
+          "releaseUrl": "https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.13",
           "output": {
-            "name": "radical-red-es-v1.12.gba",
+            "name": "radical-red-es-v1.13.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "148115cb",
-              "sha1": "6a9a364b56659b6531d8d42e89a3d45901132787",
-              "sha256": "6208fe7fe6c5294127433fa2f4d01240774e7d098c227d226910d5a9250c86a6"
+              "crc32": "acd569f5",
+              "sha1": "93b4d8b8dd344c7d87f4130566ee61b512668373",
+              "sha256": "173a32ddbd333ab1a1cc9404d9a6fb2ab32d277bf66c77586c33cc26ee30027a"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Ya no hace falta el parche de Radical Red 4.1.",

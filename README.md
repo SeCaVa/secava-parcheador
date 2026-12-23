@@ -6,7 +6,7 @@
 | [Pokémon Ghost Grey](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.08) | v1.08 | BPS | Disponible |
 | [Pokémon Pocket Mingzhu II](https://github.com/SeCaVa/Mingzhu-Koudai-Guaishou-2-Pokemon-Digimon-Castellano/releases/tag/v0.7) | v0.7 | BPS | Disponible |
 | [Pokémon Lazarus](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.15) | v1.15 | BPS | Disponible |
-| [Pokémon Radical Red](https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.12) | v1.12 | BPS | Disponible |
+| [Pokémon Radical Red](https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.13) | v1.13 | BPS | Disponible |
 | [Pokémon Unbound](https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.38) | v1.38 (con o sin ZA Megas) | BPS | Disponible |
 | [Pokémon SoulGold](https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.994) | v0.994 | BPS | Disponible · Versión de prueba |
 | [Pokémon Odyssey](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.23) | v0.23 | BPS | Disponible · Versión de prueba |
