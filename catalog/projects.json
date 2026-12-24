@@ -1376,6 +1376,158 @@
       ],
       "pendingReleases": [],
       "image": "images/monomyth.png"
+    },
+    {
+      "id": "journey",
+      "number": 20,
+      "name": "Pokémon Journey",
+      "description": "Una aventura en la que eliges las reglas, formas tu equipo y sales al camino.",
+      "author": "strey",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano",
+      "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "journey-v0-41",
+          "version": "v0.41",
+          "publishedAt": "2026-12-18",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "journey-vanilla",
+              "name": "Pokémon FireRed",
+              "region": "USA · Inglés",
+              "revision": "1.0",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "dd88761c",
+                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.41 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/download/v0.41/Journey_ES.bps",
+            "sha256": "58d952c4533d24caa136511e1b5e9a80c4b3dcbaba73e2a9c4839eb29326577e",
+            "size": 26688681
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.41",
+          "output": {
+            "name": "journey-es-v0.41.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "f051b492",
+              "sha1": "2a1c7a1e40dbec8825ef3075984229e2de8595f1",
+              "sha256": "9512ad563d098b7ee6a96bb662899405969d87cb3e961a0b4a3bffa4a3418678"
+            }
+          },
+          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": [],
+      "image": "images/journey.png"
+    },
+    {
+      "id": "elysium",
+      "number": 21,
+      "name": "Pokémon Elysium",
+      "description": "Una joven de la isla de Crysta quiere ser Maestra Pokémon. Dos partes, A y B.",
+      "author": "Black Kaiser",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano",
+      "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Cada parte se aplica sobre su propia copia limpia. Para pasar de la A a la B: guarda a bordo del S.S. Challenger y da al archivo .sav el nombre de la ROM B.",
+      "releases": [
+        {
+          "id": "elysium-v0-3-a",
+          "version": "v0.3 (parte A)",
+          "publishedAt": "2026-12-23",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "elysium-vanilla",
+              "name": "Pokémon FireRed",
+              "region": "USA · Inglés",
+              "revision": "1.0",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "dd88761c",
+                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.3/Elysium_A_ES.bps",
+            "sha256": "8b9be00aaf96a2c47d542d91a81a066485a71114f340c6e351cc3439aa28e32a",
+            "size": 6508039
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3",
+          "output": {
+            "name": "elysium-a-es-v0.3.gba",
+            "size": 16777216,
+            "hashes": {
+              "crc32": "52607900",
+              "sha1": "6c21d0982ce8cebbc5f48b061b83e3abf2ca1f3f",
+              "sha256": "bd137f1f97c39f13791777e2110b9cac6f7f2c9da18f6e853c7efb2aea23af0d"
+            }
+          },
+          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Parte A: el principio del juego.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        },
+        {
+          "id": "elysium-v0-3-b",
+          "version": "v0.3 (parte B)",
+          "publishedAt": "2026-12-23",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "elysium-vanilla",
+              "name": "Pokémon FireRed",
+              "region": "USA · Inglés",
+              "revision": "1.0",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "dd88761c",
+                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.3/Elysium_B_ES.bps",
+            "sha256": "95606e82959684ccd70bfb4e13a502225508eb2ecdf5815294d10f9f59d73687",
+            "size": 5981825
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3",
+          "output": {
+            "name": "elysium-b-es-v0.3.gba",
+            "size": 16777216,
+            "hashes": {
+              "crc32": "004aceec",
+              "sha1": "6c5afd35e7535ef513ab279c0b6cdc4a78ef4a69",
+              "sha256": "07d6150e81f1899cec21d63409dbe8bb215005000e234293eaef2876c6f13012"
+            }
+          },
+          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Parte B: la continuación. Para seguir tu partida, da al .sav de la parte A el nombre de esta ROM.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": [],
+      "image": "images/elysium.png"
     }
   ]
 }
