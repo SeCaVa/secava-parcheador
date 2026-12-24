@@ -985,9 +985,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "eggmerald-v0-1",
-          "version": "v0.1",
-          "publishedAt": "2026-12-23",
+          "id": "eggmerald-v0-2",
+          "version": "v0.2",
+          "publishedAt": "2026-12-25",
           "format": "bps",
           "bases": [
             {
@@ -1004,19 +1004,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/download/v0.1/Eggmerald_ES_9A9E0881.bps",
-            "sha256": "d4c0197aacdd06110cfd063e6c8131a9ba2c321b5ccaaf823a44ab65635330ee",
-            "size": 19213968,
-            "path": "patches/d4c0197aacdd06110cfd063e6c8131a9ba2c321b5ccaaf823a44ab65635330ee.bps"
+            "url": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/download/v0.2/Eggmerald_ES.bps",
+            "sha256": "cc26203ad7fba611bb2da3f923c00de8bb084fa501411eb28216f9bd404db3f5",
+            "size": 19216787,
+            "path": "patches/cc26203ad7fba611bb2da3f923c00de8bb084fa501411eb28216f9bd404db3f5.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.1",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.2",
           "output": {
-            "name": "eggmerald-es-v0.1.gba",
+            "name": "eggmerald-es-v0.2.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "9a9e0881",
-              "sha1": "b5cafbe2c2e98612e618841d2e1bce688edc7670",
-              "sha256": "eb01c5079076d0d4359677f2b1103cb00aa69dbe73477658c5c2d266f9941312"
+              "crc32": "3428df55",
+              "sha1": "bae4f6f95d2874a9a0cbe00a5b4e8e882cd27e6e",
+              "sha256": "02a92ea597f2cb2a809e99cb814dfd4e7c7ece2193714ef92fb6507fe0a6d3b3"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
