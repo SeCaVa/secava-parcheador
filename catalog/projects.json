@@ -807,9 +807,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
       "releases": [
         {
-          "id": "hyper-emerald-v0-6",
-          "version": "v0.6",
-          "publishedAt": "2026-12-15",
+          "id": "hyper-emerald-v0-61",
+          "version": "v0.61",
+          "publishedAt": "2026-12-24",
           "format": "bps",
           "bases": [
             {
@@ -826,18 +826,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.6/HyperEmerald_ES.bps",
-            "sha256": "3e9662042a1415260541f3941d43cb99fabf6ecd8728e85573d43419a40bd01c",
-            "size": 15487195
+            "url": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/download/v0.61/HyperEmerald_ES.bps",
+            "sha256": "aac094e1ef655eb064f2fc384eaacd3ecc67e632e2e8be4c6747b4e360526990",
+            "size": 15503633
           },
-          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.6",
+          "releaseUrl": "https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.61",
           "output": {
-            "name": "pokemon-hyper-emerald-es-v0.6.gba",
+            "name": "pokemon-hyper-emerald-es-v0.61.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "969552c9",
-              "sha1": "0da60faab87573096cf2ab0c89932728fb25d6fa",
-              "sha256": "85630b53af1b5ba0cbc1426d27ebb74fc172deb610e1c6c8b1d337cb35f68cdd"
+              "crc32": "f5a7e4cb",
+              "sha1": "52156c697c3603b65e0e1702e5b494c7411fff33",
+              "sha256": "0989619e73cc05d9feda947ec310c70fe717745489d9e13c59f50b38eb3e2dbd"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No hace falta el hack chino ni el parche en inglés, porque ya los incluye. Versión de prueba.",
