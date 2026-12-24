@@ -913,6 +913,291 @@
         }
       ],
       "pendingReleases": []
+    },
+    {
+      "id": "evolved",
+      "number": 15,
+      "name": "Pokémon Evolved",
+      "description": "Kanto con evoluciones nuevas para los 151 originales: la Pokédex llega a 354.",
+      "author": "AtSign8877 y colaboradores",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/evolved.png",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonEvolved-TraduccionCastellano",
+      "instructions": "Se aplica directamente a LeafGreen en inglés v1.1 (CRC32 DAFFECEC). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "evolved-v0-2",
+          "version": "v0.2",
+          "publishedAt": "2026-12-23",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "evolved-vanilla",
+              "name": "Pokémon LeafGreen",
+              "region": "USA / Europe (Rev 1) · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "daffecec",
+                "sha1": "7862c67bdecbe21d1d69ce082ce34327e1c6ed5e"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonEvolved-TraduccionCastellano/releases/tag/v0.2 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonEvolved-TraduccionCastellano/releases/download/v0.2/Evolved_ES.bps",
+            "sha256": "ee6819a5005df2a13ff5ef924af7252ef6357e9467a1eb25b116d7a406e32b77",
+            "size": 2480330,
+            "path": "patches/ee6819a5005df2a13ff5ef924af7252ef6357e9467a1eb25b116d7a406e32b77.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonEvolved-TraduccionCastellano/releases/tag/v0.2",
+          "output": {
+            "name": "evolved-es-v0.2.gba",
+            "size": 16777216,
+            "hashes": {
+              "crc32": "3114fb72",
+              "sha1": "59a3c4db7400e5b052c46d2c17d0d610b84f5067",
+              "sha256": "98228f3a29cab8c43923e38c661db7510b74b5138e817d335fabe06956a97f22"
+            }
+          },
+          "instructions": "Se aplica directamente a LeafGreen en inglés v1.1 (CRC32 DAFFECEC). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": []
+    },
+    {
+      "id": "eggmerald",
+      "number": 16,
+      "name": "Pokémon Eggmerald",
+      "description": "En la hierba alta de Hoenn solo hay huevos: ves su tipo y sus colores, nada más.",
+      "author": "Sir Gary",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/eggmerald.png",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "eggmerald-v0-1",
+          "version": "v0.1",
+          "publishedAt": "2026-12-23",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "eggmerald-vanilla",
+              "name": "Pokémon Emerald",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "1f1c08fb",
+                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.1 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/download/v0.1/Eggmerald_ES_9A9E0881.bps",
+            "sha256": "d4c0197aacdd06110cfd063e6c8131a9ba2c321b5ccaaf823a44ab65635330ee",
+            "size": 19213968,
+            "path": "patches/d4c0197aacdd06110cfd063e6c8131a9ba2c321b5ccaaf823a44ab65635330ee.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.1",
+          "output": {
+            "name": "eggmerald-es-v0.1.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "9a9e0881",
+              "sha1": "b5cafbe2c2e98612e618841d2e1bce688edc7670",
+              "sha256": "eb01c5079076d0d4359677f2b1103cb00aa69dbe73477658c5c2d266f9941312"
+            }
+          },
+          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": []
+    },
+    {
+      "id": "factory-adventure",
+      "number": 17,
+      "name": "Pokémon Factory Adventure",
+      "description": "Criaturas mutadas y una región sellada como zona de exclusión, sobre la primera generación.",
+      "author": "CAM",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/factory-adventure.png",
+      "platform": "GB",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonFactoryAdventure-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Red en inglés (CRC32 9F7FDD53). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "factory-adventure-v0-3",
+          "version": "v0.3",
+          "publishedAt": "2026-12-20",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "factory-adventure-vanilla",
+              "name": "Pokémon Red",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 1048576,
+              "hashes": {
+                "crc32": "9f7fdd53",
+                "sha1": "ea9bcae617fdf159b045185467ae58b2e4a48b9a"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonFactoryAdventure-TraduccionCastellano/releases/tag/v0.3 ; SHA-1: https://github.com/pret/pokered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonFactoryAdventure-TraduccionCastellano/releases/download/v0.3/Pokemon.Factory.Adventure.v0.3.Castellano.bps",
+            "sha256": "2f4c5a2a2440267f19a57ec9e020ab2bae4d913eaccd4ccb97e3112300eb7ab3",
+            "size": 448078,
+            "path": "patches/2f4c5a2a2440267f19a57ec9e020ab2bae4d913eaccd4ccb97e3112300eb7ab3.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonFactoryAdventure-TraduccionCastellano/releases/tag/v0.3",
+          "output": {
+            "name": "factory-adventure-es-v0.3.gb",
+            "size": 1048576,
+            "hashes": {
+              "crc32": "fee3e075",
+              "sha1": "af690651ab52830f9cf0c5dff444a6c324ce6c29",
+              "sha256": "ddbd25793dce7cafbaae4133b6c5c69204c58aa29ef11dffc02d975b26a0d4f6"
+            }
+          },
+          "instructions": "Se aplica directamente a Red en inglés (CRC32 9F7FDD53). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": []
+    },
+    {
+      "id": "ffvi-rotds",
+      "number": 18,
+      "name": "Final Fantasy VI: Return of the Dark Sorcerer",
+      "description": "Un hechicero juró volver al cabo de mil años. Los mil años ya han pasado.",
+      "author": "Gi Nattak",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/ffvi-rotds.png",
+      "platform": "SNES",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Final Fantasy III USA 1.0 sin cabecera (CRC32 A27F1C7A). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "ffvi-rotds-v0-87",
+          "version": "v0.87",
+          "publishedAt": "2026-12-11",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "ffvi-rotds-vanilla",
+              "name": "Final Fantasy III",
+              "region": "USA 1.0 · Inglés · sin cabecera",
+              "revision": "Base original documentada",
+              "size": 3145728,
+              "hashes": {
+                "crc32": "a27f1c7a",
+                "sha1": "4f37e4274ac3b2ea1bedb08aa149d8fc5bb676e7"
+              },
+              "evidence": "https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano/releases/tag/v0.87 ; SHA-1 calculado sobre la base con la que se generó el parche"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano/releases/download/v0.87/FFVI_RotDS_ES.bps",
+            "sha256": "ec179be306afd4ebc19d77f6f43c72a6cb46d0e04ec9757f7e57e39b7fad3a9c",
+            "size": 4346594,
+            "path": "patches/ec179be306afd4ebc19d77f6f43c72a6cb46d0e04ec9757f7e57e39b7fad3a9c.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano/releases/tag/v0.87",
+          "output": {
+            "name": "ffvi-rotds-es-v0.87.sfc",
+            "size": 8388608,
+            "hashes": {
+              "crc32": "20e15dac",
+              "sha1": "4714640f4d9b1526bcd71170d9917b1246e481ba",
+              "sha256": "b0bb4eb4c4e0da17a2a93448b716600760d4b4fcc5423f35f596c0ea7a55b557"
+            }
+          },
+          "instructions": "Se aplica directamente a Final Fantasy III USA 1.0 sin cabecera (CRC32 A27F1C7A). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": []
+    },
+    {
+      "id": "monomyth",
+      "number": 19,
+      "name": "Pokémon Monomyth",
+      "description": "La región de Athanto: amplia, salvaje y hostil, con Fakemon propios.",
+      "author": "Team Monomyth",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/monomyth.png",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "monomyth-v0-83",
+          "version": "v0.83",
+          "publishedAt": "2026-12-19",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "monomyth-vanilla",
+              "name": "Pokémon Emerald",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "1f1c08fb",
+                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.83 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/download/v0.83/Monomyth_ES.bps",
+            "sha256": "be87ad033f8e8b0701873a95592f641a232abb98d525a483f9f99fcbf92f0a70",
+            "size": 30694387,
+            "path": "patches/be87ad033f8e8b0701873a95592f641a232abb98d525a483f9f99fcbf92f0a70.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.83",
+          "output": {
+            "name": "monomyth-es-v0.83.gba",
+            "size": 33554432,
+            "hashes": {
+              "crc32": "c59263d4",
+              "sha1": "92fee725aafc36434ba1fc4e838730ca4fcffdd4",
+              "sha256": "02732ff1331697cc515885aacaa3f9373c8c3836b1c1e608aaa1b1044e00a176"
+            }
+          },
+          "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
+        }
+      ],
+      "pendingReleases": []
     }
   ]
 }
