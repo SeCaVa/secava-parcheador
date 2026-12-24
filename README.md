@@ -2,7 +2,7 @@
 
 | Traducción | Versión | Formato | Estado |
 |---|---|---|---|
-| [Pokémon Emerald Rogue EX](https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/tag/v0.69) | v0.69 | BPS | Disponible |
+| [Pokémon Emerald Rogue EX](https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/tag/v0.70) | v0.70 | BPS | Disponible |
 | [Pokémon Ghost Grey](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.08) | v1.08 | BPS | Disponible |
 | [Pokémon Pocket Mingzhu II](https://github.com/SeCaVa/Mingzhu-Koudai-Guaishou-2-Pokemon-Digimon-Castellano/releases/tag/v0.7) | v0.7 | BPS | Disponible |
 | [Pokémon Lazarus](https://github.com/SeCaVa/PokemonLazarus-Traduccion/releases/tag/v1.15) | v1.15 | BPS | Disponible |

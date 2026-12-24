@@ -15,9 +15,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses Esmeralda en castellano ni el hack ya parcheado.",
       "releases": [
         {
-          "id": "emerald-rogue-v0-69",
-          "version": "v0.69",
-          "publishedAt": "2026-12-16",
+          "id": "emerald-rogue-v0-70",
+          "version": "v0.70",
+          "publishedAt": "2026-12-24",
           "format": "bps",
           "bases": [
             {
@@ -34,19 +34,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/download/v0.69/emeraldrogue_ex_es.bps",
-            "sha256": "1095bc045ee39fba85cfc4b63b52518594e9344dd3049f400686ef4969fd9615",
-            "size": 22478918,
-            "path": "patches/1095bc045ee39fba85cfc4b63b52518594e9344dd3049f400686ef4969fd9615.bps"
+            "url": "https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/download/v0.70/emeraldrogue_ex_es.bps",
+            "sha256": "a08cab42ad78cd3b291d35b3cc38d0d4f000d334fb4a94fa6c45393db33df890",
+            "size": 22480058,
+            "path": "patches/a08cab42ad78cd3b291d35b3cc38d0d4f000d334fb4a94fa6c45393db33df890.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/tag/v0.69",
+          "releaseUrl": "https://github.com/SeCaVa/EmeraldRogue-Castellano/releases/tag/v0.70",
           "output": {
-            "name": "emerald-rogue-es-v0.69.gba",
+            "name": "emerald-rogue-es-v0.70.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "e78dd0c9",
-              "sha1": "f56b5a8a0a95f57adab3621000fb06473faa6011",
-              "sha256": "7e6a9d513ccd7f13ffb7173c0c23728bd53fe615d486d986c23032f338bcd2f8"
+              "crc32": "e067fa86",
+              "sha1": "bd10925c0bbd3a2d095a2b22dd3f871b06fc8061",
+              "sha256": "722e6b81a648198d5bfb3aa4017a7d27e7debf7ca12c79088e2d2b229b0cfcd7"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses Esmeralda en castellano ni el hack ya parcheado.",
