@@ -9,7 +9,7 @@
 | [Pokémon Radical Red](https://github.com/SeCaVa/RadicalRed-TraduccionCastellano/releases/tag/v1.13) | v1.13 | BPS | Disponible |
 | [Pokémon Unbound](https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.38) | v1.38 (con o sin ZA Megas) | BPS | Disponible |
 | [Pokémon SoulGold](https://github.com/SeCaVa/PokemonSoulGold-TraduccionCastellano/releases/tag/v0.994) | v0.994 | BPS | Disponible · Versión de prueba |
-| [Pokémon Odyssey](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.23) | v0.23 | BPS | Disponible · Versión de prueba |
+| [Pokémon Odyssey](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.31) | v0.31 | BPS | Disponible · Versión de prueba |
 | [Pokémon 4ever](https://github.com/SeCaVa/Pokemon4ever-TraduccionCastellano/releases/tag/v0.14) | v0.14 | BPS | Disponible · Versión de prueba |
 | [Pokémon Midnight](https://github.com/SeCaVa/PokemonMidnight-TraduccionCastellano/releases/tag/v0.18) | v0.18 | BPS | Disponible · Versión de prueba |
 | [Pokémon Hyper Emerald: Lost Artifacts](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.5) | v0.5 | BPS | Disponible · Versión de prueba |

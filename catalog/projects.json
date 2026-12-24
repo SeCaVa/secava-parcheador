@@ -639,9 +639,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
       "releases": [
         {
-          "id": "odyssey-v0-30",
-          "version": "v0.30",
-          "publishedAt": "2026-12-15",
+          "id": "odyssey-v0-31",
+          "version": "v0.31",
+          "publishedAt": "2026-12-24",
           "format": "bps",
           "bases": [
             {
@@ -658,98 +658,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.30/Odyssey_ES_88FBA652.bps",
-            "sha256": "2ec6ed778d03031b33079b532e7a4f17035ae03f7b8f77b4c2e52cd3907c1ff5",
-            "size": 8061362
+            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.31/Odyssey_ES.bps",
+            "sha256": "70a3eb294d2b6547f863c560f85afe35c8cd89450cd719edd0a3996a3b6a5fa0",
+            "size": 8061635
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.30",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.31",
           "output": {
-            "name": "odyssey-es-v0.30.gba",
+            "name": "odyssey-es-v0.31.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "88fba652",
-              "sha1": "3d8790efaa6234053f9103529e771d8c3839afa3",
-              "sha256": "afb3ccdcf21cd601ec120a8cfa851885a7c1a4d0af9d3ab55ce49769298d7356"
-            }
-          },
-          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
-          "redistribution": {
-            "allowed": true,
-            "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
-          }
-        },
-        {
-          "id": "odyssey-v0-29",
-          "version": "v0.29",
-          "publishedAt": "2026-12-01",
-          "format": "bps",
-          "bases": [
-            {
-              "id": "odyssey-vanilla",
-              "name": "Pokémon FireRed",
-              "region": "USA · Inglés",
-              "revision": "1.0",
-              "size": 16777216,
-              "hashes": {
-                "crc32": "dd88761c",
-                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
-              },
-              "evidence": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/blob/main/README.md ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
-            }
-          ],
-          "patch": {
-            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.29/Odyssey_ES.bps",
-            "sha256": "bb53092db36e505d96f4fb7fa5fd436ec28326f8078539ee9fb4533b3e6d41db",
-            "size": 8053071
-          },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.29",
-          "output": {
-            "name": "odyssey-es-v0.29.gba",
-            "size": 33554432,
-            "hashes": {
-              "crc32": "f5c6f74b",
-              "sha1": "baaed5c7fe5ac6f02c3ed06a20496ec67a27a57c",
-              "sha256": "d0dc943af624cdfb1f7b6dda3a7a721b1cafbb7f64d1dd6bb53fed9b57eac50a"
-            }
-          },
-          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
-          "redistribution": {
-            "allowed": true,
-            "evidence": "Integración de los parches oficiales autorizada por SeCaVa para su parcheador web."
-          }
-        },
-        {
-          "id": "odyssey-v0-28",
-          "version": "v0.28",
-          "publishedAt": "2026-11-26",
-          "format": "bps",
-          "bases": [
-            {
-              "id": "odyssey-vanilla",
-              "name": "Pokémon FireRed",
-              "region": "USA · Inglés",
-              "revision": "1.0",
-              "size": 16777216,
-              "hashes": {
-                "crc32": "dd88761c",
-                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
-              },
-              "evidence": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/blob/main/README.md ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
-            }
-          ],
-          "patch": {
-            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.28/Odyssey_ES.bps",
-            "sha256": "a1e7d1683c08874cb779de959df329fb364ad266c9d09c6b613d4e371f6ee242",
-            "size": 8052565
-          },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.28",
-          "output": {
-            "name": "odyssey-es-v0.28.gba",
-            "size": 33554432,
-            "hashes": {
-              "crc32": "5ed436ec",
-              "sha1": "3d209ee4b656bc15a3cde3a72a397589e0b89b48",
-              "sha256": "85d8109ddd0eddce150c5b8c779c35513ccde86fa372c57051dc3afd82ba895b"
+              "crc32": "f8f779e5",
+              "sha1": "82b03e3edb34aa57752daa523fdc9dec4fe68569",
+              "sha256": "b2e74ed036081e3d1ee4e8a05cb44302e8145cc544cfec83d1495eef48f785bb"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
