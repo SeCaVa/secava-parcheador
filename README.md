@@ -23,3 +23,4 @@
 | [Pokémon Monomyth](https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.83) | v0.83 | BPS | Disponible · Versión de prueba |
 | [Pokémon Journey](https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.42) | v0.42 | BPS | Disponible · Versión de prueba |
 | [Pokémon Elysium](https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3) | v0.3 (partes A y B) | BPS | Disponible · Versión de prueba |
+| [Pokémon All In](https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.1) | v0.1 | BPS | Disponible · Versión de prueba |

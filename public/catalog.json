@@ -1353,6 +1353,63 @@
         }
       ],
       "pendingReleases": []
+    },
+    {
+      "id": "all-in",
+      "number": 22,
+      "name": "Pokémon All In",
+      "description": "Una aventura en Hoenn en la que los casinos y los minijuegos de apuestas forman parte del camino.",
+      "author": "Chris Piché",
+      "credits": "Traducción y adaptación: SeCaVa. Créditos completos en el repositorio oficial.",
+      "image": "images/all-in.png",
+      "platform": "GBA",
+      "status": "experimental",
+      "repository": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano",
+      "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+      "releases": [
+        {
+          "id": "all-in-v0-1",
+          "version": "v0.1",
+          "publishedAt": "2026-12-24",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "all-in-vanilla",
+              "name": "Pokémon Emerald",
+              "region": "USA / Europe · Inglés",
+              "revision": "Base original documentada",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "1f1c08fb",
+                "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.1 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/download/v0.1/AllIn_ES.bps",
+            "sha256": "e3fd5192ac49d0e76fd84d6549cd3c0d8de03ed18e32373b23a9e55e0ec65363",
+            "size": 3977942,
+            "path": "patches/e3fd5192ac49d0e76fd84d6549cd3c0d8de03ed18e32373b23a9e55e0ec65363.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.1",
+          "output": {
+            "name": "all-in-es-v0.1.gba",
+            "size": 16777216,
+            "hashes": {
+              "crc32": "fc9b6314",
+              "sha1": "1480bd37bdb02aff367bb1f09a832b2bb79ac58b",
+              "sha256": "9edfc4a745b7bcb6cb723d55c3a2bf37f401e4eef1d27bd3fa8fd3019155987f"
+            }
+          },
+          "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: repositorio público propio con release."
+          }
+        }
+      ],
+      "pendingReleases": []
     }
   ]
 }
