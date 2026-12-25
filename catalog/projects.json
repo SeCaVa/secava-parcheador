@@ -106,9 +106,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta aplicar el hack en inglés.",
       "releases": [
         {
-          "id": "ghost-grey-v1-09",
-          "version": "v1.09",
-          "publishedAt": "2026-12-15",
+          "id": "ghost-grey-v1-1",
+          "version": "v1.1",
+          "publishedAt": "2026-12-25",
           "format": "bps",
           "bases": [
             {
@@ -125,58 +125,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/download/v1.09/GhostGrey_ES.bps",
-            "sha256": "69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277",
-            "size": 11645558
+            "url": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/download/v1.1/GhostGrey_ES.bps",
+            "sha256": "75781c53f19a94991239e4f4786bd68a6dd10de37735ff7215d3091228124e9c",
+            "size": 11645904
           },
-          "releaseUrl": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.09",
+          "releaseUrl": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.1",
           "output": {
-            "name": "ghost-grey-es-v1.09.gba",
+            "name": "ghost-grey-es-v1.1.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "e741ed6b",
-              "sha1": "e389e589dc0f8e71bb736c715e0eadf6f0c46319",
-              "sha256": "104b76b142e143444833e6f281bfe3d5f38ab378bcc68f9d44bcf1f1cf17ef8c"
-            }
-          },
-          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta aplicar el hack en inglés.",
-          "redistribution": {
-            "allowed": true,
-            "evidence": "Parche de traducción publicado por SeCaVa; integración en su parcheador autorizada por el propio traductor."
-          }
-        },
-        {
-          "id": "ghost-grey-v1-08",
-          "version": "v1.08",
-          "publishedAt": "2026-11-26",
-          "format": "bps",
-          "bases": [
-            {
-              "id": "ghost-grey-base",
-              "name": "Pokémon FireRed",
-              "region": "USA · Inglés",
-              "revision": "1.0",
-              "size": 16777216,
-              "hashes": {
-                "crc32": "dd88761c",
-                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
-              },
-              "evidence": "https://github.com/SeCaVa/GhostGrey-Traduccion/blob/main/README.md ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
-            }
-          ],
-          "patch": {
-            "url": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/download/v1.08/GhostGrey_ES.bps",
-            "sha256": "0b060bbe7c0e7aa44ae51fa6d3b8017e23842b70a072083795ecf367cfbadced",
-            "size": 11644674
-          },
-          "releaseUrl": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.08",
-          "output": {
-            "name": "ghost-grey-es-v1.08.gba",
-            "size": 33554432,
-            "hashes": {
-              "crc32": "61efda86",
-              "sha1": "7ce693176ed526e98a143c4eca9361b95e62a571",
-              "sha256": "b02c318f753b53225592acb99a9d2ee4faabe587dc2ad235dcdf6a6a661e41fb"
+              "crc32": "268042b9",
+              "sha1": "07994de0e8359a0dc52903e839b01fe3a02fc424",
+              "sha256": "b04e33d8a3cd31fcb060e8a45d402fe190493b3b46509b6c1d55e3170aa6199e"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta aplicar el hack en inglés.",

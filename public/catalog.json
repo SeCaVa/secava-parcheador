@@ -108,9 +108,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta aplicar el hack en inglés.",
       "releases": [
         {
-          "id": "ghost-grey-v1-09",
-          "version": "v1.09",
-          "publishedAt": "2026-12-15",
+          "id": "ghost-grey-v1-1",
+          "version": "v1.1",
+          "publishedAt": "2026-12-25",
           "format": "bps",
           "bases": [
             {
@@ -127,19 +127,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/download/v1.09/GhostGrey_ES.bps",
-            "sha256": "69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277",
-            "size": 11645558,
-            "path": "patches/69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277.bps"
+            "url": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/download/v1.1/GhostGrey_ES.bps",
+            "sha256": "75781c53f19a94991239e4f4786bd68a6dd10de37735ff7215d3091228124e9c",
+            "size": 11645904,
+            "path": "patches/75781c53f19a94991239e4f4786bd68a6dd10de37735ff7215d3091228124e9c.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.09",
+          "releaseUrl": "https://github.com/SeCaVa/GhostGrey-Traduccion/releases/tag/v1.1",
           "output": {
-            "name": "ghost-grey-es-v1.09.gba",
+            "name": "ghost-grey-es-v1.1.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "e741ed6b",
-              "sha1": "e389e589dc0f8e71bb736c715e0eadf6f0c46319",
-              "sha256": "104b76b142e143444833e6f281bfe3d5f38ab378bcc68f9d44bcf1f1cf17ef8c"
+              "crc32": "268042b9",
+              "sha1": "07994de0e8359a0dc52903e839b01fe3a02fc424",
+              "sha256": "b04e33d8a3cd31fcb060e8a45d402fe190493b3b46509b6c1d55e3170aa6199e"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta aplicar el hack en inglés.",
