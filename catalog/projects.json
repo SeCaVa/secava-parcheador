@@ -1230,9 +1230,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "journey-v0-42",
-          "version": "v0.42",
-          "publishedAt": "2026-12-24",
+          "id": "journey-v0-43",
+          "version": "v0.43",
+          "publishedAt": "2026-12-25",
           "format": "bps",
           "bases": [
             {
@@ -1249,18 +1249,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/download/v0.42/Journey_ES.bps",
-            "sha256": "e12c6a4d32e7a3f82742bde03e7b6efbd7ad0689406d735708b36c960580dc79",
-            "size": 26689700
+            "url": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/download/v0.43/Journey_ES.bps",
+            "sha256": "92da4adf8ec5e6c14270eb3971569abd5bdb62d90168eb3031866f33386a659b",
+            "size": 26696021
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.42",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.43",
           "output": {
-            "name": "journey-es-v0.42.gba",
+            "name": "journey-es-v0.43.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "fc842af9",
-              "sha1": "d5b3f17269cadf438cb9b055763fa23853e46208",
-              "sha256": "0fc2ec813ab4310a796092d63bd715bcf44c18fc2ff41c2112b01ddef7667609"
+              "crc32": "d8662573",
+              "sha1": "72ec71a057e05dab039ef1a0908497ca98c056ea",
+              "sha256": "f94258b854bf852065c0b6f957daf5bc3c9a94fe578471df6fcad37fb0c92297"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",
