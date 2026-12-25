@@ -1156,9 +1156,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "monomyth-v0-83",
-          "version": "v0.83",
-          "publishedAt": "2026-12-19",
+          "id": "monomyth-v0-84",
+          "version": "v0.84",
+          "publishedAt": "2026-12-25",
           "format": "bps",
           "bases": [
             {
@@ -1171,23 +1171,23 @@
                 "crc32": "1f1c08fb",
                 "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
               },
-              "evidence": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.83 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
+              "evidence": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.84 ; SHA-1: https://github.com/pret/pokeemerald/blob/master/README.md"
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/download/v0.83/Monomyth_ES.bps",
-            "sha256": "be87ad033f8e8b0701873a95592f641a232abb98d525a483f9f99fcbf92f0a70",
-            "size": 30694387,
-            "path": "patches/be87ad033f8e8b0701873a95592f641a232abb98d525a483f9f99fcbf92f0a70.bps"
+            "url": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/download/v0.84/Monomyth_ES.bps",
+            "sha256": "c1a8921cad41f14671bf1b3f00a584a435202edd5e8d458e518514abe1db1af0",
+            "size": 30695093,
+            "path": "patches/c1a8921cad41f14671bf1b3f00a584a435202edd5e8d458e518514abe1db1af0.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.83",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.84",
           "output": {
-            "name": "monomyth-es-v0.83.gba",
+            "name": "monomyth-es-v0.84.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "c59263d4",
-              "sha1": "92fee725aafc36434ba1fc4e838730ca4fcffdd4",
-              "sha256": "02732ff1331697cc515885aacaa3f9373c8c3836b1c1e608aaa1b1044e00a176"
+              "crc32": "4ccfc465",
+              "sha1": "6d2d2b052215606afc9c1ef23a907ea0b8c28498",
+              "sha256": "9f6e4592e2422697b597124fe85d2b4a3f1cf096ac7f33765088b8776d008277"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
