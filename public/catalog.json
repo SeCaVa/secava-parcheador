@@ -1368,9 +1368,9 @@
       "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "all-in-v0-1",
-          "version": "v0.1",
-          "publishedAt": "2026-12-24",
+          "id": "all-in-v0-2",
+          "version": "v0.2",
+          "publishedAt": "2026-12-30",
           "format": "bps",
           "bases": [
             {
@@ -1387,19 +1387,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/download/v0.1/AllIn_ES.bps",
-            "sha256": "e3fd5192ac49d0e76fd84d6549cd3c0d8de03ed18e32373b23a9e55e0ec65363",
-            "size": 3977942,
-            "path": "patches/e3fd5192ac49d0e76fd84d6549cd3c0d8de03ed18e32373b23a9e55e0ec65363.bps"
+            "url": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/download/v0.2/AllIn_ES.bps",
+            "sha256": "517b833a2b859280793f6d9f5f9b551ed986737b7b628b2e1c81d6c785fb8785",
+            "size": 3977970,
+            "path": "patches/517b833a2b859280793f6d9f5f9b551ed986737b7b628b2e1c81d6c785fb8785.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.1",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.2",
           "output": {
-            "name": "all-in-es-v0.1.gba",
+            "name": "all-in-es-v0.2.gba",
             "size": 16777216,
             "hashes": {
-              "crc32": "fc9b6314",
-              "sha1": "1480bd37bdb02aff367bb1f09a832b2bb79ac58b",
-              "sha256": "9edfc4a745b7bcb6cb723d55c3a2bf37f401e4eef1d27bd3fa8fd3019155987f"
+              "crc32": "91f21942",
+              "sha1": "7769f3cf0a7762cc6432ce486efa09072c454ed0",
+              "sha256": "b5f9d349271c9df1749311851fc8eae409b1f081a4bf14a071c63e5159f052e5"
             }
           },
           "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
