@@ -1342,8 +1342,8 @@
       "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "all-in-v0-3",
-          "version": "v0.3",
+          "id": "all-in-v0-4",
+          "version": "v0.4",
           "publishedAt": "2026-12-30",
           "format": "bps",
           "bases": [
@@ -1361,18 +1361,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/download/v0.3/AllIn_ES.bps",
-            "sha256": "cdd06d8cafe1784079f55f079029ff98e323520c8e4b6e4f64ce9fb08adfdf64",
-            "size": 3977887
+            "url": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/download/v0.4/AllIn_ES.bps",
+            "sha256": "19ce71dab2edc75d922edbfcc9aa291d1e4beefc192381c2f76227eb1348b542",
+            "size": 3978003
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.3",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.4",
           "output": {
-            "name": "all-in-es-v0.3.gba",
+            "name": "all-in-es-v0.4.gba",
             "size": 16777216,
             "hashes": {
-              "crc32": "f9e70c99",
-              "sha1": "293cd7189ebf27112bff5468c0bfa1db48e2cf6f",
-              "sha256": "1207c8a2b04edc736b017eb5afd79861ce28920f3bc1e35460e70f8a7490aee3"
+              "crc32": "ee8430da",
+              "sha1": "c9537b0bca2e112e58bbc61a55976917a9d05cf1",
+              "sha256": "a74dfdddedb74628dae3c4cbf26636007054da11e7db58a49410a46dedd66a2f"
             }
           },
           "instructions": "Se aplica directamente a Emerald USA (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
