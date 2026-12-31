@@ -1309,6 +1309,47 @@
             "allowed": true,
             "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
           }
+        },
+        {
+          "id": "elysium-v0-5-b",
+          "version": "v0.5 (parte B)",
+          "publishedAt": "2026-12-31",
+          "format": "bps",
+          "bases": [
+            {
+              "id": "elysium-vanilla",
+              "name": "Pokémon FireRed",
+              "region": "USA · Inglés",
+              "revision": "1.0",
+              "size": 16777216,
+              "hashes": {
+                "crc32": "dd88761c",
+                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
+              },
+              "evidence": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
+            }
+          ],
+          "patch": {
+            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.5/Elysium_B_ES.bps",
+            "sha256": "15c699746bfa34de2b8f1186eded1efb19e36bc2b087e6a6f0232662456d5774",
+            "size": 5984318,
+            "path": "patches/15c699746bfa34de2b8f1186eded1efb19e36bc2b087e6a6f0232662456d5774.bps"
+          },
+          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.5",
+          "output": {
+            "name": "elysium-b-es-v0.5.gba",
+            "size": 16777216,
+            "hashes": {
+              "crc32": "8fe4b0ad",
+              "sha1": "de46cc128a768231f700eaeed953d2c6d4844ff8",
+              "sha256": "7991b29977c9353d350b67a2b623957b3e522b2406c0821dd9fe39682aa7e428"
+            }
+          },
+          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Parte B: la continuación. Para seguir tu partida, da al .sav de la parte A el nombre de esta ROM.",
+          "redistribution": {
+            "allowed": true,
+            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
+          }
         }
       ],
       "pendingReleases": []
