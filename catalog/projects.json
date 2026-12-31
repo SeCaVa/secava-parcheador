@@ -854,9 +854,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
       "releases": [
         {
-          "id": "super-mario-mon-v0-58",
-          "version": "v0.58",
-          "publishedAt": "2026-12-29",
+          "id": "super-mario-mon-v0-59",
+          "version": "v0.59",
+          "publishedAt": "2026-12-31",
           "format": "bps",
           "bases": [
             {
@@ -873,18 +873,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.58/SuperMarioMon_ES.bps",
-            "sha256": "4eaeeb59a56fdb23299092c6245ba6c240d4b47fd043b2728e3f87a15e17b6af",
-            "size": 14213392
+            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.59/SuperMarioMon_ES.bps",
+            "sha256": "7bcdcefe4a64a74f386e2e2a716cef0e574b43b86e2448a490bcfa04f319a9ff",
+            "size": 14222042
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.58",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.59",
           "output": {
-            "name": "super-mario-mon-es-v0.58.gba",
+            "name": "super-mario-mon-es-v0.59.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "946e13ee",
-              "sha1": "205c5db3a694213a1d208b7095a77b235280aeae",
-              "sha256": "6ce5e5c175a53406d587162d656154d95b2658647ae41b28a9dd0cdb5e0ceaf0"
+              "crc32": "05a2090c",
+              "sha1": "53aeeecbbd40e73a95b38b3a5dde67f6127d9ce0",
+              "sha256": "dff2b8defb3a3b81c1f1e64d620e87bbd6d71d1603e2f863893d95d5ecb4878c"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
