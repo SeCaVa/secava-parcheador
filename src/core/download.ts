@@ -1,5 +1,5 @@
 import { MAX_PATCH, MAX_PARTS } from './patch';
-const LIMITE = 'El parche supera el límite de 192 MiB.';
+const LIMITE = 'El parche supera el límite de 256 MiB.';
 export async function downloadPatch(path: string, base: string, signal?: AbortSignal, progress: (n: number) => void = () => {}, parts?: number, expectedSize?: number) {
   if (!/^(patches\/[a-f0-9]{64}\.(bps|ups)|demo\/sample\.(bps|ups))$/.test(path)) throw new Error('Ruta de parche no permitida.');
   if (parts === undefined) return downloadOne(path, base, signal, progress, false);

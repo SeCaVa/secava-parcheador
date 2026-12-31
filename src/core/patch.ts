@@ -1,7 +1,7 @@
 import { crc32 } from './hash';
 // NDS: Negro 2 y sus hacks ocupan 512 MiB y sus parches superan los 100 MiB.
 export const MAX_ROM = 512 * 1024 * 1024;
-export const MAX_PATCH = 192 * 1024 * 1024;
+export const MAX_PATCH = 256 * 1024 * 1024;
 // GitHub Pages no sirve archivos de más de 100 MiB: los parches grandes se alojan en trozos.
 export const PART_SIZE = 48 * 1024 * 1024;
 export const MAX_PARTS = Math.ceil(MAX_PATCH / PART_SIZE);
