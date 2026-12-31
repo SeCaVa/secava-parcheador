@@ -528,9 +528,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
       "releases": [
         {
-          "id": "odyssey-v0-32",
-          "version": "v0.32",
-          "publishedAt": "2026-12-25",
+          "id": "odyssey-v0-33",
+          "version": "v0.33",
+          "publishedAt": "2026-12-31",
           "format": "bps",
           "bases": [
             {
@@ -547,19 +547,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.32/Odyssey_ES.bps",
-            "sha256": "68982c66ede00d07fbe091dca65be017b4a7a350594acf9d63617843d173fbcd",
-            "size": 8061488,
-            "path": "patches/68982c66ede00d07fbe091dca65be017b4a7a350594acf9d63617843d173fbcd.bps"
+            "url": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/download/v0.33/Odyssey_ES.bps",
+            "sha256": "651f7ef1b03acc6b10e688991ef739d025361d87e4ef2b623845cda241cc6ffe",
+            "size": 8061327,
+            "path": "patches/651f7ef1b03acc6b10e688991ef739d025361d87e4ef2b623845cda241cc6ffe.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.32",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.33",
           "output": {
-            "name": "odyssey-es-v0.32.gba",
+            "name": "odyssey-es-v0.33.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "a8ab61c0",
-              "sha1": "ac9496b10fc4786c7cc4e2fda87ef444af653dbe",
-              "sha256": "83e8b84d865c414f9d5add075297065259f4824d10f37ea56f05720a158dc9cb"
+              "crc32": "3ca634e6",
+              "sha1": "085a16ea8cc3dc10a6a0639a57ff30d6d40097ad",
+              "sha256": "8f6da17ecf89b3579fc8239332200a02d01786a4ddac0c3d0ce78c893f6f9f89"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). Incluye Odyssey 4.1.1 y la traducción v0.16. Conserva una copia de tu partida y carga el guardado normal del juego al actualizar.",
