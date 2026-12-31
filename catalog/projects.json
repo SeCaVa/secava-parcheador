@@ -854,8 +854,8 @@
       "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
       "releases": [
         {
-          "id": "super-mario-mon-v0-59",
-          "version": "v0.59",
+          "id": "super-mario-mon-v0-6",
+          "version": "v0.6",
           "publishedAt": "2026-12-31",
           "format": "bps",
           "bases": [
@@ -873,18 +873,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.59/SuperMarioMon_ES.bps",
-            "sha256": "7bcdcefe4a64a74f386e2e2a716cef0e574b43b86e2448a490bcfa04f319a9ff",
-            "size": 14222042
+            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.6/SuperMarioMon_ES.bps",
+            "sha256": "4f53ddd330d29aebaf48dbc96e11a6f15b9ea05e7e32e07426db9ea1ce377b7d",
+            "size": 14224356
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.59",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.6",
           "output": {
-            "name": "super-mario-mon-es-v0.59.gba",
+            "name": "super-mario-mon-es-v0.6.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "05a2090c",
-              "sha1": "53aeeecbbd40e73a95b38b3a5dde67f6127d9ce0",
-              "sha256": "dff2b8defb3a3b81c1f1e64d620e87bbd6d71d1603e2f863893d95d5ecb4878c"
+              "crc32": "b92c38cf",
+              "sha1": "7fbc92b414043896543e121622c4369c3412d90b",
+              "sha256": "7a8e8f63778db81054895f0563d14d79df9d34c5f318fe7658b134ed2c84178d"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
