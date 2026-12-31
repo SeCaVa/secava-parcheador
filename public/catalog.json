@@ -1270,9 +1270,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Cada parte se aplica sobre su propia copia limpia. Para pasar de la A a la B: guarda a bordo del S.S. Challenger y da al archivo .sav el nombre de la ROM B.",
       "releases": [
         {
-          "id": "elysium-v0-4-a",
-          "version": "v0.4 (parte A)",
-          "publishedAt": "2026-12-28",
+          "id": "elysium-v0-5-a",
+          "version": "v0.5 (parte A)",
+          "publishedAt": "2026-12-31",
           "format": "bps",
           "bases": [
             {
@@ -1289,63 +1289,22 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.4/Elysium_A_ES.bps",
-            "sha256": "b3223a052e7307d40f5e690a8d11e91555072d2087af917eb842c733821d85cb",
-            "size": 6510391,
-            "path": "patches/b3223a052e7307d40f5e690a8d11e91555072d2087af917eb842c733821d85cb.bps"
+            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.5/Elysium_A_ES.bps",
+            "sha256": "de2786a964f17c78b63c6ba4c23775917c998cccf79bf9c2eaa37cd6cb15127d",
+            "size": 6510511,
+            "path": "patches/de2786a964f17c78b63c6ba4c23775917c998cccf79bf9c2eaa37cd6cb15127d.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.4",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.5",
           "output": {
-            "name": "elysium-a-es-v0.4.gba",
+            "name": "elysium-a-es-v0.5.gba",
             "size": 16777216,
             "hashes": {
-              "crc32": "c9652d96",
-              "sha1": "0f7b0b8bd3716d2b7cce4d0e914397178528d29e",
-              "sha256": "c6e882702f23e3154e1d7124bb4d48bf9a3d2bf062d226d605b5e0f720642d1e"
+              "crc32": "b65ec3c1",
+              "sha1": "90fa38a2925fd96ed9b8f549a0eb97b6e92ed327",
+              "sha256": "a751267f0adcfee1add4466d7164b75456c2232738e2d95e09e3f1f54fb828f0"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Parte A: el principio del juego.",
-          "redistribution": {
-            "allowed": true,
-            "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
-          }
-        },
-        {
-          "id": "elysium-v0-4-b",
-          "version": "v0.4 (parte B)",
-          "publishedAt": "2026-12-28",
-          "format": "bps",
-          "bases": [
-            {
-              "id": "elysium-vanilla",
-              "name": "Pokémon FireRed",
-              "region": "USA · Inglés",
-              "revision": "1.0",
-              "size": 16777216,
-              "hashes": {
-                "crc32": "dd88761c",
-                "sha1": "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc"
-              },
-              "evidence": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.3 ; SHA-1: https://github.com/pret/pokefirered/blob/master/README.md"
-            }
-          ],
-          "patch": {
-            "url": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/download/v0.4/Elysium_B_ES.bps",
-            "sha256": "578415a04ad7b777aa31746fd17cccf6ac8a84dbc9d32087d12b96cfe745e4d2",
-            "size": 5984200,
-            "path": "patches/578415a04ad7b777aa31746fd17cccf6ac8a84dbc9d32087d12b96cfe745e4d2.bps"
-          },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.4",
-          "output": {
-            "name": "elysium-b-es-v0.4.gba",
-            "size": 16777216,
-            "hashes": {
-              "crc32": "87555464",
-              "sha1": "84e51913e00241f5660e8a4d063dd128e836a754",
-              "sha256": "571a2327f4be9f0289b7c59218dc520af26a4590583d114550549c0edd3af617"
-            }
-          },
-          "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada. Parte B: la continuación. Para seguir tu partida, da al .sav de la parte A el nombre de esta ROM.",
           "redistribution": {
             "allowed": true,
             "evidence": "SeCaVa 24-dic-2026: petición de añadirlo al parcheador; repositorio público propio."
