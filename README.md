@@ -12,7 +12,7 @@
 | [Pokémon Odyssey](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/tag/v0.33) | v0.33 | BPS | Disponible · Versión de prueba |
 | [Pokémon 4ever](https://github.com/SeCaVa/Pokemon4ever-TraduccionCastellano/releases/tag/v0.14) | v0.14 | BPS | Disponible · Versión de prueba |
 | [Pokémon Midnight](https://github.com/SeCaVa/PokemonMidnight-TraduccionCastellano/releases/tag/v0.18) | v0.18 | BPS | Disponible · Versión de prueba |
-| [Pokémon Hyper Emerald: Lost Artifacts](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.64) | v0.64 | BPS | Disponible · Versión de prueba |
+| [Pokémon Hyper Emerald: Lost Artifacts](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.65) | v0.65 | BPS | Disponible · Versión de prueba |
 | [Pokémon SuperMarioMon](https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.61) | v0.61 | BPS | Disponible |
 | [Pokémon Boundless Black 2](https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.85) | v0.85 | BPS | Disponible · Versión de prueba · NDS |
 | [Pokémon Boundless Black 2 SCV Edition (English)](https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/en-v0.85) | en-v0.85 | BPS | Disponible · Versión de prueba · NDS · inglés (interfaz en inglés con `?lang=en`) |
