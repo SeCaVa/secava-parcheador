@@ -799,8 +799,8 @@
       "image": "images/boundless-black-2.png",
       "releases": [
         {
-          "id": "boundless-black-2-en-v0-84",
-          "version": "en-v0.84",
+          "id": "boundless-black-2-en-v0-85",
+          "version": "en-v0.85",
           "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
@@ -818,18 +818,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/en-v0.84/Boundless_EN_540900FD.bps",
-            "sha256": "8f3a513de4ced83d6ed67c2040dc9c46bb5c433f2dd4e634825f844437075a37",
-            "size": 201937472
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/en-v0.85/Boundless_EN_1D04E1A4.bps",
+            "sha256": "880ef40b4f88b2e0191afa5cb0584d2790a0973ded06f16b83ffde74fc1352c7",
+            "size": 201937738
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/en-v0.84",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/en-v0.85",
           "output": {
-            "name": "boundless-black-2-scv-edition-en-v0.84.nds",
+            "name": "boundless-black-2-scv-edition-en-v0.85.nds",
             "size": 536870912,
             "hashes": {
-              "crc32": "540900fd",
-              "sha1": "46e896f23d73565d2d3decbc181398bda00e25a7",
-              "sha256": "10ecb458cc95df268b755b65c3fd1f249bbac690af5eba26715b2b2a1177b6ca"
+              "crc32": "1d04e1a4",
+              "sha1": "4509e6947cddc85b7eb0e51a8c00e333e9e19fa8",
+              "sha256": "9526328c8802368d4930cc2fe4ae0441e9ec8f9abd586bdd0fa289f6f57851b0"
             }
           },
           "instructions": "Apply it directly to Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, 512 MiB (CRC32 D4427FD1). Do not use a Spanish Black 2 or the already patched hack. It is a 512 MiB NDS game: if your phone browser runs out of memory, close other tabs or use a computer.",
