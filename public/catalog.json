@@ -1213,9 +1213,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "journey-v0-45",
-          "version": "v0.45",
-          "publishedAt": "2026-12-31",
+          "id": "journey-v0-46",
+          "version": "v0.46",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -1232,19 +1232,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/download/v0.45/Journey_ES.bps",
-            "sha256": "142531f3e4addaffce16cf5c26656fc5351e6cbf53929dd59048584714c6f61f",
-            "size": 26699803,
-            "path": "patches/142531f3e4addaffce16cf5c26656fc5351e6cbf53929dd59048584714c6f61f.bps"
+            "url": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/download/v0.46/Journey_ES.bps",
+            "sha256": "bf368408a7f2dad762e3ebfabf6a2cd268a7773c9d3c4dda77d014276966db6a",
+            "size": 26701635,
+            "path": "patches/bf368408a7f2dad762e3ebfabf6a2cd268a7773c9d3c4dda77d014276966db6a.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.45",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.46",
           "output": {
-            "name": "journey-es-v0.45.gba",
+            "name": "journey-es-v0.46.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "b8e4b06b",
-              "sha1": "c183f25b441aeeee6e97d60dae265c8c6e83e90b",
-              "sha256": "5eed50949517a0d5fc5b886ef1f11eca5843916d992dfc29e2e953500f44bbb2"
+              "crc32": "a1355a42",
+              "sha1": "2ca9ea3e3aaca78de2c6dfbc141affe2d3ce6e47",
+              "sha256": "0b9add902164bce03102d62e8d8716b7bce79f3353c7d835a05de1ed20e97e01"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No uses una ROM ya parcheada.",

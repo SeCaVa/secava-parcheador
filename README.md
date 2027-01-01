@@ -21,6 +21,6 @@
 | [Pokémon Factory Adventure](https://github.com/SeCaVa/PokemonFactoryAdventure-TraduccionCastellano/releases/tag/v0.3) | v0.3 | BPS | Disponible · Versión de prueba · GB |
 | [Final Fantasy VI: Return of the Dark Sorcerer](https://github.com/SeCaVa/FinalFantasyVI-RotDS-TraduccionCastellano/releases/tag/v0.87) | v0.87 | BPS | Disponible · Versión de prueba · SNES |
 | [Pokémon Monomyth](https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.86) | v0.86 | BPS | Disponible · Versión de prueba |
-| [Pokémon Journey](https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.45) | v0.45 | BPS | Disponible · Versión de prueba |
+| [Pokémon Journey](https://github.com/SeCaVa/PokemonJourney-TraduccionCastellano/releases/tag/v0.46) | v0.46 | BPS | Disponible · Versión de prueba |
 | [Pokémon Elysium](https://github.com/SeCaVa/PokemonElysium-TraduccionCastellano/releases/tag/v0.5) | v0.5 (partes A y B) | BPS | Disponible · Versión de prueba |
 | [Pokémon All In](https://github.com/SeCaVa/PokemonAllIn-TraduccionCastellano/releases/tag/v0.4) | v0.4 | BPS | Disponible · Versión de prueba |
