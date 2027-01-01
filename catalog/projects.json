@@ -966,9 +966,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "eggmerald-v0-2",
-          "version": "v0.2",
-          "publishedAt": "2026-12-25",
+          "id": "eggmerald-v0-3",
+          "version": "v0.3",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -985,18 +985,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/download/v0.2/Eggmerald_ES.bps",
-            "sha256": "cc26203ad7fba611bb2da3f923c00de8bb084fa501411eb28216f9bd404db3f5",
-            "size": 19216787
+            "url": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/download/v0.3/Eggmerald_ES.bps",
+            "sha256": "bc0111d925e507cb89477dd25afd4054c57b9d225f3d3c7fa9a1149560859020",
+            "size": 19216989
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.2",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.3",
           "output": {
-            "name": "eggmerald-es-v0.2.gba",
+            "name": "eggmerald-es-v0.3.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "3428df55",
-              "sha1": "bae4f6f95d2874a9a0cbe00a5b4e8e882cd27e6e",
-              "sha256": "02a92ea597f2cb2a809e99cb814dfd4e7c7ece2193714ef92fb6507fe0a6d3b3"
+              "crc32": "62284b45",
+              "sha1": "b97b7aca8224a0ce8c7dbbfb0f1cc2813cb73315",
+              "sha256": "438e7064a8b61f9fa9e2efa75a32cc7d1a8abaf6e8c946827b213bfc2ce9cc79"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
