@@ -1134,9 +1134,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
       "releases": [
         {
-          "id": "monomyth-v0-85",
-          "version": "v0.85",
-          "publishedAt": "2026-12-29",
+          "id": "monomyth-v0-86",
+          "version": "v0.86",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -1153,18 +1153,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/download/v0.85/Monomyth_ES.bps",
-            "sha256": "2062f5bd365399aae3634d6cc3ed79584d29b12730470da8f3c43920fd9cb474",
-            "size": 30695229
+            "url": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/download/v0.86/Monomyth_ES.bps",
+            "sha256": "66f7e098390f6190e8b2728d326e510b13d642e872f2108eaeeaa01be4ea06d8",
+            "size": 30694125
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.85",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonMonomyth-TraduccionCastellano/releases/tag/v0.86",
           "output": {
-            "name": "monomyth-es-v0.85.gba",
+            "name": "monomyth-es-v0.86.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "ad66dba5",
-              "sha1": "77553c7954255abde9be9a381fce122c88b32ac5",
-              "sha256": "b97f63c6c23a6cb8bbdd2ece3f680dab0f446316c5b93c4fd996fcb11db594fb"
+              "crc32": "cc2bd600",
+              "sha1": "4d7315c2475066116c99246880ae703c433c257d",
+              "sha256": "ea0af0154ee0306cd805a8205f8b3c0cefb34091fd18812128f36a159b0e7bde"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (CRC32 1F1C08FB). No uses una ROM ya parcheada.",
