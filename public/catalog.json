@@ -871,9 +871,9 @@
       "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
       "releases": [
         {
-          "id": "super-mario-mon-v0-6",
-          "version": "v0.6",
-          "publishedAt": "2026-12-31",
+          "id": "super-mario-mon-v0-61",
+          "version": "v0.61",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -890,19 +890,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.6/SuperMarioMon_ES.bps",
-            "sha256": "4f53ddd330d29aebaf48dbc96e11a6f15b9ea05e7e32e07426db9ea1ce377b7d",
-            "size": 14224356,
-            "path": "patches/4f53ddd330d29aebaf48dbc96e11a6f15b9ea05e7e32e07426db9ea1ce377b7d.bps"
+            "url": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/download/v0.61/SuperMarioMon_ES.bps",
+            "sha256": "0137eefa6fa4f679483e114ae00a9712f8f983dcae4b2fffe04365cae3026c10",
+            "size": 14219472,
+            "path": "patches/0137eefa6fa4f679483e114ae00a9712f8f983dcae4b2fffe04365cae3026c10.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.6",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.61",
           "output": {
-            "name": "super-mario-mon-es-v0.6.gba",
+            "name": "super-mario-mon-es-v0.61.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "b92c38cf",
-              "sha1": "7fbc92b414043896543e121622c4369c3412d90b",
-              "sha256": "7a8e8f63778db81054895f0563d14d79df9d34c5f318fe7658b134ed2c84178d"
+              "crc32": "b94e281a",
+              "sha1": "8bb5fcd029102a4301de8e0547d4302ba6d07d18",
+              "sha256": "4b82b54f1a944644a1f1f47bcc139f2235250e756428518dbf280fbba344ccaf"
             }
           },
           "instructions": "Se aplica directamente a Emerald en inglés (USA, Europe), CRC32 1F1C08FB. No uses una ROM ya parcheada ni la de otra versión del hack.",
