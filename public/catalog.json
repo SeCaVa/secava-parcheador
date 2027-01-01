@@ -373,9 +373,9 @@
       "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta el parche oficial de Unbound.",
       "releases": [
         {
-          "id": "unbound-v1-39",
-          "version": "v1.39",
-          "publishedAt": "2026-12-25",
+          "id": "unbound-v1-40",
+          "version": "v1.40",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -392,19 +392,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/download/v1.39/Unbound_ES_v1.39.bps",
-            "sha256": "c8e109761f6fcdaae7a725bc85c8692b5f2038129a3be405635859487f3d7684",
-            "size": 23846653,
-            "path": "patches/c8e109761f6fcdaae7a725bc85c8692b5f2038129a3be405635859487f3d7684.bps"
+            "url": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/download/v1.40/Unbound_ES_v1.40.bps",
+            "sha256": "17686c88eba0620229a447d0beec4c02dab9d74d192c3fa94c8f78521f5e9faa",
+            "size": 23846668,
+            "path": "patches/17686c88eba0620229a447d0beec4c02dab9d74d192c3fa94c8f78521f5e9faa.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.39",
+          "releaseUrl": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.40",
           "output": {
-            "name": "unbound-es-v1.39.gba",
+            "name": "unbound-es-v1.40.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "e7c41866",
-              "sha1": "aa5a11a81245d70b5a325f757bfa98db0479f555",
-              "sha256": "ab0f8587f2051580a838aa6cc60395c1a085a878512608e7e6e9f20942b0e915"
+              "crc32": "e7c06978",
+              "sha1": "270e90f1d2e6cb9821e09a3315256f8fad60917d",
+              "sha256": "16691dd04ba1eec8f6d219911a05d5d80abadc8e77303d44453c5af969f392b1"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta el parche oficial de Unbound. Con ZA Megas (parche de fans de Alphapenguin42).",
@@ -414,9 +414,9 @@
           }
         },
         {
-          "id": "unbound-v1-39-sinza",
-          "version": "v1.39 (sin ZA Megas)",
-          "publishedAt": "2026-12-25",
+          "id": "unbound-v1-40-sinza",
+          "version": "v1.40 (sin ZA Megas)",
+          "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
             {
@@ -433,19 +433,19 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/download/v1.39/Unbound_ES_v1.39_sinZA.bps",
-            "sha256": "0a97da7de9331589dd59db3d5f11c5c04d7a09c8247d86dff81fd20116fd51c9",
-            "size": 23491289,
-            "path": "patches/0a97da7de9331589dd59db3d5f11c5c04d7a09c8247d86dff81fd20116fd51c9.bps"
+            "url": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/download/v1.40/Unbound_ES_v1.40_sinZA.bps",
+            "sha256": "f1c5b04ff7b4837e3dbb581f8cc584ceea8ff6fa155a5ce20b14e218fb3dcb13",
+            "size": 23491304,
+            "path": "patches/f1c5b04ff7b4837e3dbb581f8cc584ceea8ff6fa155a5ce20b14e218fb3dcb13.bps"
           },
-          "releaseUrl": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.39",
+          "releaseUrl": "https://github.com/SeCaVa/Unbound-TraduccionCastellano/releases/tag/v1.40",
           "output": {
-            "name": "unbound-es-v1.39-sinza.gba",
+            "name": "unbound-es-v1.40-sinza.gba",
             "size": 33554432,
             "hashes": {
-              "crc32": "a16c50b1",
-              "sha1": "fafb87b8b9a0d98df4cbae0bac2b04661138c11b",
-              "sha256": "0697611b0cfebbe86f7a7ad0724b66cca866b2550f293a9db298a9e6c32cb3e7"
+              "crc32": "7e0fd746",
+              "sha1": "64de96281fb8d9949115ec625f188989b3415969",
+              "sha256": "59deddff70737a7b93d55b1170f4bc3ca0c9d729aa904e8eb150c282b05069e9"
             }
           },
           "instructions": "Se aplica directamente a FireRed USA revisión 1.0 (CRC32 DD88761C). No hace falta el parche oficial de Unbound. Sin ZA Megas (Unbound oficial).",
