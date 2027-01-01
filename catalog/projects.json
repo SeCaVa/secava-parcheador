@@ -744,8 +744,8 @@
       "image": "images/boundless-black-2.png",
       "releases": [
         {
-          "id": "boundless-black-2-v0-84",
-          "version": "v0.84",
+          "id": "boundless-black-2-v0-85",
+          "version": "v0.85",
           "publishedAt": "2027-01-01",
           "format": "bps",
           "bases": [
@@ -763,18 +763,18 @@
             }
           ],
           "patch": {
-            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.84/Boundless_ES_9EDBDCC7.bps",
-            "sha256": "c128fc9ffc14c408f83bb8e8de7192f7185ccfaa42ba200f1353147eb7727fe3",
-            "size": 210810021
+            "url": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/download/v0.85/Boundless_ES_0F2177A5.bps",
+            "sha256": "c1df3c5f0be2af075fb99c0c31a0ca659e877c34d50a33b125ab3da7df28e531",
+            "size": 210810345
           },
-          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.84",
+          "releaseUrl": "https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.85",
           "output": {
-            "name": "boundless-black-2-es-v0.84.nds",
+            "name": "boundless-black-2-es-v0.85.nds",
             "size": 536870912,
             "hashes": {
-              "crc32": "9edbdcc7",
-              "sha1": "e5b04127833cbdb258a7b851dac663c45906560f",
-              "sha256": "20907f69fde639ce61c9f27b7f658d185ae128ac0ec444c87b03b34f61a5244d"
+              "crc32": "0f2177a5",
+              "sha1": "d8413577240aa1b93a1acf927ad1adb009f807c4",
+              "sha256": "c26f34a22261b684fab307b98a432d5bcc1edca0bf93f70083d983c7defbdd49"
             }
           },
           "instructions": "Se aplica directamente a Pokémon Black Version 2 (USA, Europe), NDSi Enhanced, de 512 MiB (CRC32 D4427FD1). No uses Negro 2 en castellano ni el hack ya parcheado. Es un juego de NDS de 512 MiB: si el navegador del móvil se queda sin memoria, cierra otras pestañas o usa un ordenador.",

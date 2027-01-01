@@ -14,7 +14,7 @@
 | [Pokémon Midnight](https://github.com/SeCaVa/PokemonMidnight-TraduccionCastellano/releases/tag/v0.18) | v0.18 | BPS | Disponible · Versión de prueba |
 | [Pokémon Hyper Emerald: Lost Artifacts](https://github.com/SeCaVa/Pokemon-Hyper-Emerald-Traduccion/releases/tag/v0.64) | v0.64 | BPS | Disponible · Versión de prueba |
 | [Pokémon SuperMarioMon](https://github.com/SeCaVa/PokemonSuperMarioMon-TraduccionCastellano/releases/tag/v0.6) | v0.6 | BPS | Disponible |
-| [Pokémon Boundless Black 2](https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.84) | v0.84 | BPS | Disponible · Versión de prueba · NDS |
+| [Pokémon Boundless Black 2](https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/v0.85) | v0.85 | BPS | Disponible · Versión de prueba · NDS |
 | [Pokémon Boundless Black 2 SCV Edition (English)](https://github.com/SeCaVa/PokemonBoundlessBlack2-TraduccionCastellano/releases/tag/en-v0.85) | en-v0.85 | BPS | Disponible · Versión de prueba · NDS · inglés (interfaz en inglés con `?lang=en`) |
 | [Pokémon Evolved](https://github.com/SeCaVa/PokemonEvolved-TraduccionCastellano/releases/tag/v0.2) | v0.2 | BPS | Disponible · Versión de prueba |
 | [Pokémon Eggmerald](https://github.com/SeCaVa/PokemonEggmerald-TraduccionCastellano/releases/tag/v0.3) | v0.3 | BPS | Disponible · Versión de prueba |
